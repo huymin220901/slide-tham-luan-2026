@@ -67,24 +67,6 @@
       "format": "jpg",
       "scale": 1
     },
-    "medal11989.jpg": {
-      "mode": "render",
-      "node": "133:11989",
-      "format": "jpg",
-      "scale": 2
-    },
-    "medal11992.jpg": {
-      "mode": "render",
-      "node": "133:11992",
-      "format": "jpg",
-      "scale": 2
-    },
-    "medal11995.jpg": {
-      "mode": "render",
-      "node": "133:11995",
-      "format": "jpg",
-      "scale": 2
-    },
     "photo8a.jpg": {
       "mode": "render",
       "node": "133:12021",
@@ -127,10 +109,6 @@
       "format": "jpg",
       "scale": 1.5
     },
-    "soldier3.avif": {
-      "mode": "fill",
-      "node": "133:11934"
-    },
     "soldier14.avif": {
       "mode": "fill",
       "node": "133:12129"
@@ -150,6 +128,60 @@
     "logo_badge.png": {
       "mode": "fill",
       "node": "I133:12243;25:2227"
+    },
+    "photo3.jpg": {
+      "mode": "render",
+      "node": "335:8193",
+      "format": "jpg",
+      "scale": 2
+    },
+    "photo6a.jpg": {
+      "mode": "render",
+      "node": "343:8674",
+      "format": "jpg",
+      "scale": 2
+    },
+    "photo6b.jpg": {
+      "mode": "render",
+      "node": "343:8670",
+      "format": "jpg",
+      "scale": 2
+    },
+    "photo6c.jpg": {
+      "mode": "render",
+      "node": "343:8666",
+      "format": "jpg",
+      "scale": 2
+    },
+    "photo10a.jpg": {
+      "mode": "render",
+      "node": "343:8911",
+      "format": "jpg",
+      "scale": 2
+    },
+    "photo10b.jpg": {
+      "mode": "render",
+      "node": "343:8921",
+      "format": "jpg",
+      "scale": 2
+    },
+    "photo18a.jpg": {
+      "mode": "render",
+      "node": "340:1245",
+      "format": "jpg",
+      "scale": 2
+    },
+    "photo18b.jpg": {
+      "mode": "render",
+      "node": "340:1262",
+      "format": "jpg",
+      "scale": 2
+    },
+    "photo18c.jpg": {
+      "mode": "render",
+      "node": "343:8890",
+      "format": "jpg",
+      "scale": 2
     }
   }
 }

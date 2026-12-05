@@ -179,3 +179,16 @@ body.static .slide{transition:none}
 #loader .lb{width:min(320px,60vw);height:3px;background:rgba(243,198,83,.2);border-radius:2px;overflow:hidden}
 #loader .lb i{display:block;height:100%;width:0;background:#f3c653;transition:width .2s ease}
 .band.mid{justify-content:center;padding-left:0}
+
+/* ---------- Thẻ có ảnh trên đầu (slide 6, 10) ---------- */
+.pcard{border-radius:16px;overflow:hidden;background:#fbf6ea;box-shadow:var(--glow)}
+.pcard>img{display:block;width:100%;object-fit:cover}
+.pcard .pb{padding:48px 40px 0}
+.pcard .h{font:700 32px/1.3 "Be Vietnam Pro";color:var(--red)}
+.pcard .p{margin-top:20px;font:400 24px/1.45 "Be Vietnam Pro";color:#5a3a22;text-align:justify}
+.pcard .bd{position:absolute;left:40px;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;
+  border:3px solid transparent;background:linear-gradient(var(--wine),var(--wine)) padding-box,var(--g1h) border-box}
+.pcard .bd span{font:800 27px/1 Montserrat}
+.stars.sm{height:29px}
+.stars.sm::before{top:13.5px}
+.stars.sm::after{top:1.5px;width:27px;height:26px;margin-left:-13.5px}

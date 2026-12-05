@@ -82,7 +82,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 - Vàng `--gold #f3c653`, kem `--cream #fff8e6`, đỏ chữ `--red #b8121a`, đỏ rượu `--wine #7a0a0f`.
 - Gradient kim loại `--g1` (#fff3c4 → #f6d06a → #c99030 → #fbe6a2 → #b07a1e); gradient nhạt `--pale` (#fffbea → #f7dc93).
 - Chữ ánh kim: `.t-gold` / `.t-pale` (background-clip:text). Bóng chữ dùng `filter: drop-shadow` qua `.sh-lg` / `.sh-sm`, vì `text-shadow` không hợp với chữ gradient.
-- Component: `.ptitle` (tiêu đề trang), `.band` (băng vàng; `.band.mid` = căn giữa, dùng ở slide 6/8/9/10, slide 3 căn trái), `.cell` / `.cell.row` (ô lưới), `.card.cream` / `.card.glass` / `.card.dark` (thẻ), `.toc` (dòng mục lục), `.bul` (gạch đầu dòng sao), `.stars` (dải sao), `.node.gold` / `.node.dark` (nút sơ đồ tròn), `.halo`, `.dots`.
+- Component: `.ptitle` (tiêu đề trang), `.band` (băng vàng; `.band.mid` = căn giữa, dùng ở slide 6/8/9/10, slide 3 căn trái), `.cell` / `.cell.row` (ô lưới), `.card.cream` / `.card.glass` / `.card.dark` (thẻ), `.toc` (dòng mục lục), `.bul` (gạch đầu dòng sao), `.stars` (dải sao), `.node.gold` / `.node.dark` (nút sơ đồ tròn), `.pcard` (thẻ có ảnh trên đầu + huy hiệu số `.bd` + phần chữ `.pb`, dùng ở slide 6/10), `.stars.sm` (dải sao nhỏ), `.halo`, `.dots`.
 
 ## 5. Bản đồ slide ↔ Figma
 
@@ -90,14 +90,14 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 |---|---|---|
 | 01 | Bìa | 133:12208 |
 | 02 | Người trình bày (khung chân dung đang trống) | 133:12238 |
-| 03 | Đặt vấn đề (ảnh chiến sĩ chào) | 133:11907 |
+| 03 | Đặt vấn đề (ảnh khung viền vàng bên phải) | 335:8166 |
 | 04 | Thông điệp cốt lõi (so sánh 2 thẻ) | 133:11935 |
 | 05 | Bố cục tham luận (mục lục I–V) | 133:11963 |
-| 06 | Ba yêu cầu mới (3 thẻ kem + huy chương ảnh) | 133:11979 |
+| 06 | Ba yêu cầu mới (3 thẻ có ảnh trên đầu) | 329:7715 |
 | 07 | Câu nhấn (trích dẫn) | 133:11999 |
 | 08 | Năm hạn chế (+ 3 ảnh) | 133:12009 |
 | 09 | Bảy nhóm giải pháp (7 ô lưới) | 133:12027 |
-| 10 | Giải pháp 01 & 02 | 133:12042 |
+| 10 | Giải pháp 01 & 02 (2 thẻ có ảnh trên đầu) | 336:8348 |
 | 11 | Giải pháp 03 & 04 (sơ đồ 3 vòng) | 133:12052 |
 | 12 | Giải pháp 05 (vòng cải tiến) | 133:12074 |
 | 13 | Giải pháp 06 (3 khung ảnh) | 133:12101 |
@@ -105,7 +105,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 | 15 | Nguyên tắc "Năm lấy" | 133:12132 |
 | 16 | Kiến nghị, đề xuất (4 thẻ) | 133:12164 |
 | 17 | Quyết tâm thực hiện (ảnh xe + nền đỏ mờ dần) | 133:12175 |
-| 18 | Lời cảm ơn | 133:12194 |
+| 18 | Lời cảm ơn (chia đôi: chữ trái, lưới 3 ảnh phải) | 340:1122 |
 
 Ảnh ↔ node: xem `figma-assets.json`.
 - `mode:"render"` xuất nguyên lớp qua `/v1/images`.
@@ -114,7 +114,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 ## 6. Bẫy khi lấy ảnh từ Figma (quan trọng)
 1. **Ảnh xuất bị phẳng nền trắng.** Ảnh xuất qua Figma MCP `download_assets` từ các lớp có image fill / mask thường bị trộn lên nền trắng (mất alpha). Áp dụng cho huy chương, khung ảnh, huy hiệu, thanh tiến trình, ảnh tách nền.
    - Ảnh tách nền (`soldier3`, `soldier14`), huy hiệu, sao: dùng **ảnh gốc của fill** (mode `fill`).
-   - Huy chương slide 6: dùng ảnh xuất + `clip-path:circle(73px at 88px 78px)`. Tâm lệch lên 10px vì vùng xuất có cả bóng đổ (0,10). Phần trắng giữa vòng viền và ảnh vẫn còn; người dùng đã thử bỏ rồi yêu cầu quay lại cách này.
+   - Ảnh có quầng sáng/bóng đổ (slide 3, 13, 18): bọc trong div đúng khung node (`overflow:hidden`, bo góc, `box-shadow` dựng lại bằng CSS), đặt ảnh lệch âm theo chênh lệch giữa render bounds và khung node (slide 3/13: -18px; slide 18: -30px/-16px).
    - Khung ảnh slide 13: ảnh xuất + `clip-path:inset(18px round 12px)` + div quầng sáng riêng phía sau.
    - Thanh tiến trình: dựng lại bằng HTML/CSS (không dùng ảnh).
 2. **Opacity của chính lớp bị bỏ khi xuất.** Lớp "Ảnh nền · Chìm" có opacity 16% (slide 1 là 22%), nên đặt `opacity:.16` trong HTML.
@@ -124,7 +124,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 
 ## 7. Triển khai
 - Đẩy lên `main` thì GitHub Pages tự build sau khoảng 1–2 phút.
-- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là v=4) để trình duyệt không trộn bản cũ với bản mới.
+- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=5, deck v=4) để trình duyệt không trộn bản cũ với bản mới.
 - Ảnh xem trước link: thẻ `og:*` / `twitter:*` trong `<head>` trỏ tới `thumbnail.jpg` bằng URL tuyệt đối của Pages. Đổi tên miền thì sửa các thẻ này.
 - Commit message tiếng Việt, mô tả ngắn thay đổi.
 
@@ -136,6 +136,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 5. Kiểm tra mọi đường dẫn `assets/...` đều tồn tại.
 
 ## 9. Việc còn mở / ghi chú
+- Comment trong Figma ("Update lại phần này"…) là yêu cầu cập nhật từ người dùng. Đọc bằng `get_comments` (chưa resolve); vị trí comment cho biết slide nào.
 - Slide 2: khung chân dung đang để trống. Cách chèn ảnh có trong README (thay khối `.portrait-photo`).
 - Chữ không đồng bộ từ Figma: sửa chữ trong Figma thì phải sửa tay trong `index.html`.
 - `cap-nhat-anh-tu-figma.py` chưa chạy thử với token thật.
