@@ -261,3 +261,36 @@ body.static .slide{transition:none}
 .kcell .nb span{font:700 15px/1.2 Montserrat;letter-spacing:.18em;color:#f3c653}
 .kcell .h{margin-top:14px;font:600 30px/1.22 "Be Vietnam Pro"}
 .kcell .p{margin-top:14px;width:480px;font:400 19px/1.4 "Be Vietnam Pro";opacity:.9}
+
+/* =========================================================
+   HIỆU ỨNG THẺ (CARD) — deck.js tự gắn class .fx-card và đổi data-a thành card / cardL / cardR
+   1) Thẻ nổi lên có chiều sâu (nghiêng 3D + mờ → rõ)
+   2) Ảnh trong thẻ thu nhỏ dần về đúng cỡ
+   3) Huy hiệu số bật ra, sau đó tiêu đề rồi nội dung trượt lên
+   4) Vệt sáng quét chéo qua thẻ
+   ========================================================= */
+.fx-card{overflow:hidden}
+.slide.active [data-a=card]{animation-name:aCard;animation-duration:1.15s;transform-origin:center bottom}
+.slide.active [data-a=cardL]{animation-name:aCardL;animation-duration:1.15s;transform-origin:left center}
+.slide.active [data-a=cardR]{animation-name:aCardR;animation-duration:1.15s;transform-origin:right center}
+@keyframes aCard{from{opacity:0;transform:perspective(1400px) translateY(70px) rotateX(24deg) scale(.94);filter:blur(6px)}60%{filter:blur(0)}to{opacity:1;transform:none;filter:none}}
+@keyframes aCardL{from{opacity:0;transform:perspective(1400px) translateX(-90px) rotateY(20deg) scale(.95);filter:blur(6px)}60%{filter:blur(0)}to{opacity:1;transform:none;filter:none}}
+@keyframes aCardR{from{opacity:0;transform:perspective(1400px) translateX(90px) rotateY(-20deg) scale(.95);filter:blur(6px)}60%{filter:blur(0)}to{opacity:1;transform:none;filter:none}}
+
+.slide.active .fx-card img{animation:fxImg 1.8s cubic-bezier(.2,.75,.25,1) both;animation-delay:calc(var(--d,0s) + .05s)}
+@keyframes fxImg{from{transform:scale(1.2);filter:brightness(1.35) saturate(.7)}to{transform:none;filter:none}}
+
+.slide.active .fx-card :is(.bd,.badge,.no,.nb b,.tag,.n,.crit b){animation:fxPop .75s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--d,0s) + .45s)}
+@keyframes fxPop{from{opacity:0;transform:scale(.3) rotate(-12deg)}}
+.slide.active .fx-card :is(.h,.s,.t,.crit span,.nb span,.nb i){animation:fxText .7s cubic-bezier(.2,.75,.25,1) both;animation-delay:calc(var(--d,0s) + .6s)}
+.slide.active .fx-card .p{animation:fxText .7s cubic-bezier(.2,.75,.25,1) both;animation-delay:calc(var(--d,0s) + .78s)}
+@keyframes fxText{from{opacity:0;transform:translateY(20px)}}
+
+.fx-card>.sheen{position:absolute;inset:0;z-index:5;pointer-events:none;overflow:hidden;border-radius:inherit}
+.fx-card>.sheen::before{content:"";position:absolute;top:-30%;bottom:-30%;left:-60%;width:40%;opacity:0;transform:skewX(-20deg);
+  background:linear-gradient(90deg,rgba(255,248,220,0),rgba(255,248,220,.42),rgba(255,248,220,0))}
+.slide.active .fx-card>.sheen::before{animation:fxSheen 1.3s ease-in-out both;animation-delay:calc(var(--d,0s) + .9s)}
+@keyframes fxSheen{from{left:-60%;opacity:1}to{left:140%;opacity:1}}
+
+body.static .fx-card *,body.static .fx-card>.sheen::before{animation:none!important}
+@media (prefers-reduced-motion:reduce){.slide.active .fx-card *,.slide.active .fx-card>.sheen::before{animation-duration:.01s!important}}
