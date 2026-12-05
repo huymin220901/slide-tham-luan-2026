@@ -146,7 +146,7 @@ img.el{display:block}
 @keyframes aZoom{from{opacity:0;transform:scale(.86)}to{opacity:1;transform:none}}
 @keyframes aPop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
 @keyframes aFade{from{opacity:0}to{opacity:1}}
-@keyframes aWipe{from{opacity:1;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes aWipe{from{opacity:1;clip-path:inset(-40px 100% -40px -40px)}to{opacity:1;clip-path:inset(-40px -40px -40px -40px)}}
 @keyframes aDraw{from{opacity:1;transform:scaleX(0)}to{opacity:1;transform:none}}
 @keyframes aDrop{from{opacity:0;transform:translateY(-30px) scale(1.15)}to{opacity:1;transform:none}}
 

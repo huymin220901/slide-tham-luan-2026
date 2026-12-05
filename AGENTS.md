@@ -64,6 +64,7 @@ Không có build step, không dependency. Chỉ là file tĩnh. Font lấy từ 
 - Thời điểm: `deck.js` tự rải theo thứ tự DOM (`0.25s + k*0.14s`); `data-d="1.2"` để đặt tay (giây).
 - Hiệu ứng nền chạy liên tục: class `kb` (Ken Burns), `breathe`, `float`, `spin`. Băng vàng `.band` có vệt sáng quét qua (`::after`).
 - **Bẫy đã gặp:** không gắn `data-a` và một class hiệu ứng liên tục (`float`, `kb`…) **trên cùng một phần tử**. Thuộc tính `animation` sẽ ghi đè nhau và phần tử ẩn mãi (opacity 0). Cách làm đúng là bọc: ngoài `data-a`, trong `float` (xem ảnh chiến sĩ slide 3).
+- **Bẫy đã gặp:** hiệu ứng `wipe` dùng `clip-path:inset(...)`. Nếu inset bằng 0 theo chiều dọc thì dấu chữ hoa nhô khỏi khung bị cắt (dòng "THAM LUẬN HỘI NGHỊ…" slide 1). Keyframe `aWipe` vì thế nới -40px trên/dưới/trái.
 - **Bẫy đã gặp:** `backdrop-filter` không hoạt động nếu nằm trong phần tử đang có animation (cha thành backdrop root). Vì vậy nhãn "KHÔNG PHẢI" ở slide 4 là phần tử riêng (`.chead`), không nằm trong thẻ.
 - **Hiệu ứng thẻ (card):** `deck.js` tự tìm các thẻ có `data-a` (`.pcard,.card,.cell,.np,.yes,.kcell,.step,.crit`), gắn class `.fx-card`, đổi `data-a` thành `card` (up/zoom/pop/fade) hoặc `cardL`/`cardR` (left/right) và chèn `<i class="sheen">`. Thẻ nổi lên nghiêng 3D, mờ chuyển rõ; ảnh trong thẻ thu từ 1.2× về đúng cỡ; huy hiệu số bật ra (+0.45s); tiêu đề (+0.6s) rồi nội dung (+0.78s) trượt lên; vệt sáng quét chéo (+0.9s). Mọi mốc tính theo `--d` của thẻ. Muốn bỏ hiệu ứng này cho một thẻ: thêm class `no-fx`. Keyframe chữ/huy hiệu chỉ khai báo `from` để giữ nguyên opacity gốc (ví dụ chữ gạch ngang slide 4 có opacity .6).
 - Chuyển slide: crossfade. Slide cũ giữ class `.leaving` 850ms để nội dung không biến mất đột ngột.
@@ -131,7 +132,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 
 ## 7. Triển khai
 - Đẩy lên `main` thì GitHub Pages tự build sau khoảng 1–2 phút.
-- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=12, deck v=5) để trình duyệt không trộn bản cũ với bản mới.
+- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=13, deck v=5) để trình duyệt không trộn bản cũ với bản mới.
 - Ảnh xem trước link: thẻ `og:*` / `twitter:*` trong `<head>` trỏ tới `thumbnail.jpg` bằng URL tuyệt đối của Pages. Đổi tên miền thì sửa các thẻ này.
 - Commit message tiếng Việt, mô tả ngắn thay đổi.
 
