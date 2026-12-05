@@ -129,7 +129,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 
 ## 7. Triển khai
 - Đẩy lên `main` thì GitHub Pages tự build sau khoảng 1–2 phút.
-- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=9, deck v=5) để trình duyệt không trộn bản cũ với bản mới.
+- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=10, deck v=5) để trình duyệt không trộn bản cũ với bản mới.
 - Ảnh xem trước link: thẻ `og:*` / `twitter:*` trong `<head>` trỏ tới `thumbnail.jpg` bằng URL tuyệt đối của Pages. Đổi tên miền thì sửa các thẻ này.
 - Commit message tiếng Việt, mô tả ngắn thay đổi.
 

@@ -203,7 +203,7 @@ body.static .slide{transition:none}
 .toc .n i{font-style:normal}
 
 /* ---------- v3 · Slide 4: cặp "Không phải" → "Mà là" ---------- */
-.np{width:520px;height:340px;border-radius:16px;background:rgba(41,38,38,.45);border:1.5px solid rgba(255,248,230,.3)}
+.np{width:520px;height:340px;border-radius:16px;background:rgba(0,0,0,.12);border:1.5px solid rgba(255,248,230,.3)}
 .np .tag{position:absolute;left:31px;top:31px;height:53px;display:flex;align-items:center;gap:12px;padding:0 26px 0 23px;border-radius:30px;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,248,230,.45);color:#f3c653}
 .np .tag svg{width:26px;height:26px}
 .np .tag span{font:800 20px/1 Montserrat;letter-spacing:.1em;color:var(--cream)}
