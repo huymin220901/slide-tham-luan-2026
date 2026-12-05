@@ -151,10 +151,8 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 
 Mỗi phiên bản lớn được gắn tag git. Muốn xem hoặc khôi phục bản cũ: `git checkout v1` (xem), `git checkout main` (quay lại).
 
-### Sau v3 (06/12/2026, chưa gắn tag)
-- Thêm hiệu ứng riêng cho thẻ (card) trên mọi slide: thẻ nổi 3D, ảnh thu về, huy hiệu bật, chữ hiện lần lượt, vệt sáng quét qua (xem mục 3).
-
 ### v3 (06/12/2026, tag `v3`)
+- **Hiệu ứng thẻ (card)** trên mọi slide: thẻ nổi 3D, ảnh thu về, huy hiệu bật, chữ hiện lần lượt, vệt sáng quét qua (xem mục 3).
 Dựng lại theo section Figma mới "Ver 02" (`363:2056`), nay là 19 slide:
 - **Slide 4:** bố cục mới gồm 2 cặp. Thẻ tối "Không phải" (chữ gạch ngang) → nút mũi tên → thẻ kem "Mà là" có ảnh bên trái (`.np`, `.nparr`, `.yes`; ảnh `photo4a/b.jpg`).
 - **Slide 11:** 3 nút ảnh tròn (`.pnode`, ảnh `photo11a/b/c.jpg`), tâm "Hiệp đồng" (`.hub`), tam giác nét đứt cùng 3 nét liền từ tâm. Ảnh hiện trước, chữ hiện sau (theo comment).
