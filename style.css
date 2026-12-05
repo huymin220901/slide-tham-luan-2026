@@ -79,7 +79,8 @@ img.el{display:block}
 .card.cream{background:#fbf6ea;border:3px solid var(--gold);box-shadow:var(--glow)}
 .card.glass{background:rgba(255,248,230,.07);border:1.5px solid rgba(255,248,230,.28);padding:42px}
 .card .badge{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font:800 27px/1 Montserrat}
-.card.cream .badge{background:var(--wine);border:3px solid var(--gold);color:var(--gold)}
+.card.cream .badge{border:3px solid transparent;background:linear-gradient(var(--wine),var(--wine)) padding-box,var(--g1h) border-box}
+.card.cream .badge span{background:var(--g1);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
 .card.glass .badge{background:var(--g1h);color:var(--red)}
 .card .h{margin-top:20px;font:700 32px/1.3 "Be Vietnam Pro"}
 .card.cream .h{color:var(--red)}
