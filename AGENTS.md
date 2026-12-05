@@ -122,7 +122,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
    - Ảnh có quầng sáng/bóng đổ (slide 3, 13, 18): bọc trong div đúng khung node (`overflow:hidden`, bo góc, `box-shadow` dựng lại bằng CSS), đặt ảnh lệch âm theo chênh lệch giữa render bounds và khung node (slide 3/13: -18px; slide 18: -30px/-16px).
    - Khung ảnh slide 13: ảnh xuất + `clip-path:inset(18px round 12px)` + div quầng sáng riêng phía sau.
    - Thanh tiến trình: dựng lại bằng HTML/CSS (không dùng ảnh).
-2. **Lớp "Ảnh nền · Chìm" phải dùng ảnh gốc, không dùng ảnh render.** Lớp có opacity 16% (slide 1 là 22%), hòa trộn **Luminosity**, phía trên là lớp "Viền tối" (radial #a40505 0% → #7a0a0f 55%; slide 2, 7 kết thúc bằng #a40505). Ảnh render bị trộn lên nền trắng, mất tương phản, nên khi hòa trộn Luminosity ảnh gần như biến mất và nền ngả xám (lỗi đã gặp). Trong HTML: `.bg.chim` (ảnh gốc `chim_<hash>.avif`, `mix-blend-mode:luminosity`, `opacity:.16`) + `.bg.vig` (slide 2, 7: `.bg.vig.hi`).
+2. **Lớp "Ảnh nền · Chìm" phải dùng ảnh gốc, không dùng ảnh render.** Lớp có opacity 16% (slide 1 là 22%), hòa trộn **Luminosity**, phía trên là lớp "Viền tối" (radial #a40505 0% → #7a0a0f 55%; slide 2, 7 kết thúc bằng #a40505). Ảnh render bị trộn lên nền trắng, mất tương phản, nên khi hòa trộn Luminosity ảnh gần như biến mất và nền ngả xám (lỗi đã gặp). Trong HTML: `.bg.chim` (ảnh gốc `chim_<hash>.jpg` (không dùng AVIF: `sips` làm 6/7 ảnh trong suốt hoàn toàn, kể cả từ JPG), `mix-blend-mode:luminosity`, `opacity:.16`) + `.bg.vig` (slide 2, 7: `.bg.vig.hi`).
    - Nền gốc theo biến thể component "Nền": `nenA` = 8:16 (trống đồng giữa), `nenB` = 8:24 (chương mục, có hào quang), `nenC` = 8:20 (trống đồng phải: slide 3, 5, 8, 10, 12).
    - Thay ảnh cùng tên thì trình duyệt có thể giữ bản cũ trong cache; nên đổi tên file khi thay ảnh.
 3. **Slide 17:** "Mask group" xuất ra bị mất mask. Nền đỏ dựng lại bằng `nenB.avif` + `mask-image: linear-gradient(90deg,#000 44%,transparent 64%)`.
@@ -168,7 +168,7 @@ Dựng lại theo section Figma mới "Ver 02" (`363:2056`), nay là 19 slide:
 - **Slide 6, 10, 13:** đổi ảnh (`photo6a`, `photo6c`, `photo10a`, `photo13b`). Ảnh giữa slide 13 nay cắt đúng khung, không còn lệch -18px.
 - **Slide 9:** 7 ô xuất hiện lần lượt, cách nhau 0,25 giây (theo comment).
 - **Slide 11:** huy hiệu số thẻ kính chuyển sang nền vàng, số đỏ rượu.
-- **Nền mọi slide:** ảnh chìm dùng ảnh gốc (`chim_*.avif`) hòa trộn Luminosity + viền tối như Figma; thêm `nenC` (trống đồng phải) cho slide 3, 5, 8, 10, 12.
+- **Nền mọi slide:** ảnh chìm dùng ảnh gốc (`chim_*.jpg`) hòa trộn Luminosity + viền tối như Figma; thêm `nenC` (trống đồng phải) cho slide 3, 5, 8, 10, 12.
 
 ### v2 (05/12/2026, tag `v2`)
 Cập nhật theo các comment của người dùng trong Figma:
