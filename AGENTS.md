@@ -82,7 +82,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 ## 4. Token thiết kế (style.css `:root`)
 - Vàng `--gold #f3c653`, kem `--cream #fff8e6`, đỏ chữ `--red #b8121a`, đỏ rượu `--wine #7a0a0f`.
 - Gradient kim loại `--g1` (#fff3c4 → #f6d06a → #c99030 → #fbe6a2 → #b07a1e); gradient nhạt `--pale` (#fffbea → #f7dc93).
-- Chữ ánh kim: `.t-gold` / `.t-pale` (background-clip:text). Bóng chữ dùng `filter: drop-shadow` qua `.sh-lg` / `.sh-sm`, vì `text-shadow` không hợp với chữ gradient.
+- Chữ ánh kim: `.t-gold` / `.t-pale` (background-clip:text). **Bẫy đã gặp:** nền chỉ tô trong khung dòng chữ nên dấu chồng của chữ hoa tiếng Việt (Ố, Ắ, Ẳ, Ệ…) bị cắt mất. Đã sửa bằng `padding-block:.3em .12em` + `margin-block:-.3em -.12em` trên `.t-gold,.t-pale`. Phần tử nào đặt `margin-top` riêng phải trừ `.3em` (ví dụ `.ptitle .tt{margin-top:calc(12px - .3em)}`). Mọi chữ gradient tự viết thêm, như `.pill span`, cũng cần `padding-block` tương tự. Bóng chữ dùng `filter: drop-shadow` qua `.sh-lg` / `.sh-sm`, vì `text-shadow` không hợp với chữ gradient.
 - Component: `.ptitle` (tiêu đề trang), `.band` (băng vàng; `.band.mid` = căn giữa, dùng ở slide 6/8/9/10, slide 3 căn trái), `.cell` / `.cell.row` (ô lưới), `.card.cream` / `.card.glass` / `.card.dark` (thẻ), `.toc` (dòng mục lục), `.bul` (gạch đầu dòng sao), `.stars` (dải sao), `.node.gold` / `.node.dark` (nút sơ đồ tròn), `.pcard` (thẻ có ảnh trên đầu + huy hiệu số `.bd` + phần chữ `.pb`, dùng ở slide 6/10). Huy hiệu số của thẻ kem (`.card.cream .badge`) và thẻ ảnh (`.pcard .bd`) cùng kiểu: nền đỏ rượu, viền 3px ánh kim (`--g1h`, kỹ thuật padding-box/border-box), số ánh kim (`<span>` bên trong, background-clip:text), `.stars.sm` (dải sao nhỏ), `.halo`, `.dots`.
 
 ## 5. Bản đồ slide ↔ Figma
@@ -125,7 +125,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 
 ## 7. Triển khai
 - Đẩy lên `main` thì GitHub Pages tự build sau khoảng 1–2 phút.
-- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=6, deck v=4) để trình duyệt không trộn bản cũ với bản mới.
+- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=7, deck v=4) để trình duyệt không trộn bản cũ với bản mới.
 - Ảnh xem trước link: thẻ `og:*` / `twitter:*` trong `<head>` trỏ tới `thumbnail.jpg` bằng URL tuyệt đối của Pages. Đổi tên miền thì sửa các thẻ này.
 - Commit message tiếng Việt, mô tả ngắn thay đổi.
 
@@ -156,6 +156,7 @@ Cập nhật theo các comment của người dùng trong Figma:
 - **Slide 9:** hàng ô trên `top:266`, hàng dưới `top:501`.
 - **Slide 10:** 2 thẻ `.pcard` (`photo10a/b.jpg`); băng vàng ở `top:882`.
 - **Slide 16:** huy hiệu số dùng viền và chữ ánh kim.
+- **Mọi slide:** sửa lỗi mất dấu chữ hoa trên chữ ánh kim (ví dụ "THEN CHỐT", "THẲNG THẮN", nhãn "HUẤN LUYỆN · DIỄN TẬP · TÁC CHIẾN" ở slide 1).
 - **Slide 18:** bố cục mới chia đôi (frame `340:1122`): khối lời cảm ơn bên trái xếp dạng cột flex, đường chia vàng dọc ở giữa, lưới 3 ảnh bên phải (`photo18a/b/c.jpg`).
 - Xóa `medal*.jpg` và `soldier3.avif` vì không còn dùng.
 
