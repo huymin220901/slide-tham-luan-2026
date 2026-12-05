@@ -17,7 +17,7 @@ Mở link hoặc tải lại trang luôn bắt đầu từ slide 1. Muốn nhả
 ## Các file
 
 ```
-index.html                 ← NỘI DUNG 18 slide (sửa chữ ở đây)
+index.html                 ← NỘI DUNG 19 slide (sửa chữ ở đây)
 style.css                  ← màu, font, kiểu thẻ, kiểu hiệu ứng
 deck.js                    ← điều khiển + chữ chân trang, logo
 assets/                    ← ảnh xuất từ Figma

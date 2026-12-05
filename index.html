@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Montserrat:wght@700;800;900&family=Playfair+Display:ital,wght@0,900;1,700&family=Tinos:ital,wght@1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <style>
 /* Chi tiết riêng của một vài slide */
 .rule{display:flex;align-items:center;gap:10px;width:230px;height:14px}
@@ -155,15 +155,15 @@
   <!-- Ảnh khung viền vàng (nằm trên băng vàng). Ảnh xuất từ Figma có thêm 18px quầng sáng mỗi bên nên lệch -18px và cắt theo khung -->
   <div class="el" data-a="right" data-d=".5" style="left:1310px;top:250px;width:510px;height:660px;border-radius:16px;overflow:hidden;box-shadow:var(--glow)"><img class="el" src="assets/photo3.jpg" alt="" style="left:-18px;top:-18px;width:546px;height:696px"></div>
 
-  <div class="el" data-a="fade" data-d="1.5" style="left:100px;top:600px;font:500 22px/1.27 'Be Vietnam Pro'">Yêu cầu đối với cán bộ, chiến sĩ trước những tình huống phức tạp, đột xuất</div>
-  <div class="el cell" data-a="up" data-d="1.7" style="left:100px;top:640px;width:270px;height:187px"><div class="n mont t-gold">01</div><div class="t">Giỏi chuyên môn</div></div>
-  <div class="el cell" data-a="up" data-d="1.85" style="left:390px;top:640px;width:270px;height:187px"><div class="n mont t-gold">02</div><div class="t">Vững bản lĩnh</div></div>
-  <div class="el cell" data-a="up" data-d="2" style="left:680px;top:640px;width:270px;height:187px"><div class="n mont t-gold">03</div><div class="t">Linh hoạt trong xử lý</div></div>
-  <div class="el cell" data-a="up" data-d="2.15" style="left:970px;top:640px;width:270px;height:187px"><div class="n mont t-gold">04</div><div class="t">Phối hợp<br>chặt chẽ</div></div>
+  <div class="el" data-a="fade" data-d="1.5" style="left:100px;top:653px;font:500 30px/1.27 'Be Vietnam Pro'">Yêu cầu đối với cán bộ, chiến sĩ trước những tình huống phức tạp, đột xuất</div>
+  <div class="el cell" data-a="up" data-d="1.7" style="left:100px;top:723px;width:270px;height:187px"><div class="n mont t-gold">01</div><div class="t">Giỏi chuyên môn</div></div>
+  <div class="el cell" data-a="up" data-d="1.85" style="left:390px;top:723px;width:270px;height:187px"><div class="n mont t-gold">02</div><div class="t">Vững bản lĩnh</div></div>
+  <div class="el cell" data-a="up" data-d="2" style="left:680px;top:723px;width:270px;height:187px"><div class="n mont t-gold">03</div><div class="t">Linh hoạt trong xử lý</div></div>
+  <div class="el cell" data-a="up" data-d="2.15" style="left:970px;top:723px;width:270px;height:187px"><div class="n mont t-gold">04</div><div class="t">Phối hợp<br>chặt chẽ</div></div>
 </section>
 
 <!-- =====================================================
-     04 · THÔNG ĐIỆP CỐT LÕI
+     04 · THÔNG ĐIỆP CỐT LÕI (từng cặp: "Không phải" → "Mà là" có ảnh)
      ===================================================== -->
 <section class="slide" data-chrome="logo footer" data-prog="mo-dau">
   <div class="bg" style="background-image:url(assets/nenA.avif)"></div>
@@ -174,20 +174,15 @@
     <span class="tt t-gold sh-lg">KHÔNG PHẢI NHIỀU HƠN – MÀ LÀ ĐÚNG HƠN</span>
   </div>
 
-  <div class="el cmp" data-a="left" data-d=".5" style="left:110px;top:280px;background:rgba(255,248,230,.07);border:1.5px solid rgba(255,248,230,.25)">
-    <div class="row" data-icon="x" style="left:58px;top:98px;font-weight:600;color:rgba(255,248,230,.55)"><span>Huấn luyện nhiều hơn</span></div>
-    <div class="row" data-icon="x" style="left:58px;top:179px;font-weight:600;color:rgba(255,248,230,.55)"><span>Diễn tập để hoàn thành kịch bản</span></div>
-  </div>
+  <!-- Cặp 1 -->
+  <div class="el np" data-a="left" data-d=".4" style="left:100px;top:226px"><div class="tag" data-icon="x"><span>KHÔNG PHẢI</span></div><div class="s">Huấn luyện nhiều hơn</div></div>
+  <div class="el nparr" data-a="pop" data-d=".9" data-icon="arrow" style="left:660px;top:354px"></div>
+  <div class="el yes" data-a="right" data-d="1.2" style="left:784px;top:226px"><img src="assets/photo4a.jpg" alt=""><div class="tx"><div class="tag" data-icon="tick"><span>MÀ LÀ</span></div><div class="s">Huấn luyện<br><b>Đúng – Trúng – Sát thực tế</b></div></div></div>
 
-  <!-- Nhãn "KHÔNG PHẢI" tách riêng để lớp kính mờ (blur) che được viền thẻ phía dưới -->
-  <div class="el chead" data-a="left" data-d=".5" data-icon="x" style="left:322px;top:239px;background:rgba(255,255,255,.24);border:3px solid rgba(255,255,255,.3);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);color:rgba(255,248,230,.85)"><span>KHÔNG PHẢI</span></div>
-  <div class="el" data-a="pop" data-d="1.1" data-icon="arrow" style="left:930px;top:548px;width:64px;height:64px;color:#f3c653"></div>
-
-  <div class="el cmp" data-a="right" data-d="1.4" style="left:1050px;top:280px;background:#fbf6ea;border:4px solid #f3c653;box-shadow:var(--glow)">
-    <div class="head" data-icon="tick" style="background:var(--pale);border:3px solid #fbe39a;color:var(--red)"><span>MÀ LÀ</span></div>
-    <div class="row" style="left:40px;top:96px;width:672px;font-weight:700;color:var(--red)"><img src="assets/star_bullet.png" alt=""><span>Huấn luyện đúng – trúng – sát thực tế</span></div>
-    <div class="row" style="left:40px;top:177px;width:672px;font-weight:700;color:var(--red)"><img src="assets/star_bullet.png" alt=""><span>Diễn tập để kiểm nghiệm năng lực chỉ huy, hiệp đồng và xử lý tình huống thực tế</span></div>
-  </div>
+  <!-- Cặp 2 -->
+  <div class="el np" data-a="left" data-d="1.8" style="left:100px;top:606px"><div class="tag" data-icon="x"><span>KHÔNG PHẢI</span></div><div class="s">Diễn tập để hoàn thành kịch bản</div></div>
+  <div class="el nparr" data-a="pop" data-d="2.3" data-icon="arrow" style="left:660px;top:734px"></div>
+  <div class="el yes" data-a="right" data-d="2.6" style="left:784px;top:606px"><img src="assets/photo4b.jpg" alt=""><div class="tx"><div class="tag" data-icon="tick"><span>MÀ LÀ</span></div><div class="s">Diễn tập để kiểm nghiệm năng lực chỉ huy, hiệp đồng và xử lý tình huống thực tế</div></div></div>
 </section>
 
 <!-- =====================================================
@@ -203,11 +198,11 @@
   <div class="el stars" data-a="wipe" style="left:100px;top:674px;width:420px"></div>
   <div class="el" data-a="up" style="left:100px;top:754px;width:560px;font:500 26px/1.45 'Be Vietnam Pro'">Năm phần trình bày, đi từ nhận diện yêu cầu đến giải pháp và quyết tâm hành động.</div>
 
-  <div class="el toc" data-a="right" data-d=".9" style="left:760px;top:210px;width:1060px"><span class="n">I</span><span class="t">Nhận diện những yêu cầu mới</span></div>
-  <div class="el toc" data-a="right" data-d="1.05" style="left:760px;top:352px;width:1060px"><span class="n">II</span><span class="t">Hạn chế, vấn đề cần quan tâm từ thực tiễn</span></div>
-  <div class="el toc" data-a="right" data-d="1.2" style="left:760px;top:494px;width:1060px"><span class="n">III</span><span class="t">07 nhóm giải pháp trọng tâm</span></div>
-  <div class="el toc" data-a="right" data-d="1.35" style="left:760px;top:636px;width:1060px"><span class="n">IV</span><span class="t">Một số kiến nghị, đề xuất</span></div>
-  <div class="el toc" data-a="right" data-d="1.5" style="left:760px;top:778px;width:1060px"><span class="n">V</span><span class="t">Quyết tâm thực hiện</span></div>
+  <div class="el toc" data-a="right" data-d=".9" style="left:760px;top:210px;width:1060px"><span class="n"><i class="t-lg">I</i></span><span class="t">Nhận diện những yêu cầu mới</span></div>
+  <div class="el toc" data-a="right" data-d="1.05" style="left:760px;top:352px;width:1060px"><span class="n"><i class="t-lg">II</i></span><span class="t">Hạn chế, vấn đề cần quan tâm từ thực tiễn</span></div>
+  <div class="el toc" data-a="right" data-d="1.2" style="left:760px;top:494px;width:1060px"><span class="n"><i class="t-lg">III</i></span><span class="t">07 nhóm giải pháp trọng tâm</span></div>
+  <div class="el toc" data-a="right" data-d="1.35" style="left:760px;top:636px;width:1060px"><span class="n"><i class="t-lg">IV</i></span><span class="t">Một số kiến nghị, đề xuất</span></div>
+  <div class="el toc" data-a="right" data-d="1.5" style="left:760px;top:778px;width:1060px"><span class="n"><i class="t-lg">V</i></span><span class="t">Quyết tâm thực hiện</span></div>
 </section>
 
 <!-- =====================================================
@@ -266,11 +261,11 @@
     <span class="tt t-gold sh-lg">NĂM VẤN ĐỀ CẦN NHÌN NHẬN THẲNG THẮN</span>
   </div>
 
-  <div class="el toc" data-a="left" style="left:100px;top:238px;width:1140px"><span class="n">1</span><span class="t" style="font-size:30px">Nội dung huấn luyện có mặt chưa thật sát yêu cầu nhiệm vụ</span></div>
-  <div class="el toc" data-a="left" style="left:100px;top:354px;width:1140px"><span class="n">2</span><span class="t" style="font-size:30px">Tình huống diễn tập chưa đa dạng, thiếu yếu tố bất ngờ</span></div>
-  <div class="el toc" data-a="left" style="left:100px;top:470px;width:1140px"><span class="n">3</span><span class="t" style="font-size:30px">Chỉ huy, điều hành, hiệp đồng cần rèn luyện thường xuyên hơn</span></div>
-  <div class="el toc" data-a="left" style="left:100px;top:586px;width:1140px"><span class="n">4</span><span class="t" style="font-size:30px">Đội ngũ cán bộ huấn luyện chất lượng chưa đồng đều</span></div>
-  <div class="el toc" data-a="left" style="left:100px;top:702px;width:1140px"><span class="n">5</span><span class="t" style="font-size:30px">Cơ sở vật chất, thao trường, ứng dụng KHCN cần đầu tư, đổi mới</span></div>
+  <div class="el toc" data-a="left" style="left:100px;top:238px;width:1140px"><span class="n"><i class="t-lg">1</i></span><span class="t" style="font-size:30px">Nội dung huấn luyện có mặt chưa thật sát yêu cầu nhiệm vụ</span></div>
+  <div class="el toc" data-a="left" style="left:100px;top:354px;width:1140px"><span class="n"><i class="t-lg">2</i></span><span class="t" style="font-size:30px">Tình huống diễn tập chưa đa dạng, thiếu yếu tố bất ngờ</span></div>
+  <div class="el toc" data-a="left" style="left:100px;top:470px;width:1140px"><span class="n"><i class="t-lg">3</i></span><span class="t" style="font-size:30px">Chỉ huy, điều hành, hiệp đồng cần rèn luyện thường xuyên hơn</span></div>
+  <div class="el toc" data-a="left" style="left:100px;top:586px;width:1140px"><span class="n"><i class="t-lg">4</i></span><span class="t" style="font-size:30px">Đội ngũ cán bộ huấn luyện chất lượng chưa đồng đều</span></div>
+  <div class="el toc" data-a="left" style="left:100px;top:702px;width:1140px"><span class="n"><i class="t-lg">5</i></span><span class="t" style="font-size:30px">Cơ sở vật chất, thao trường, ứng dụng KHCN cần đầu tư, đổi mới</span></div>
 
   <img class="el" data-a="right" data-d=".6" src="assets/photo8a.jpg" alt="" style="left:1290px;top:250px;width:530px;height:340px">
   <img class="el" data-a="up" data-d="1" src="assets/photo8b.jpg" alt="" style="left:1290px;top:606px;width:257px;height:204px">
@@ -291,15 +286,15 @@
     <span class="tt t-gold sh-lg">BẢY NHÓM GIẢI PHÁP NÂNG CAO HIỆU QUẢ</span>
   </div>
 
-  <div class="el cell row" data-a="pop" style="left:100px;top:266px;width:410px;height:203px"><div class="n mont t-gold">01</div><div style="color:#f3c653"><span data-icon="doc"></span><div class="t" style="color:var(--cream)">Đổi mới tư duy, nội dung, phương pháp huấn luyện</div></div></div>
-  <div class="el cell row" data-a="pop" style="left:534px;top:266px;width:410px;height:203px"><div class="n mont t-gold">02</div><div style="color:#f3c653"><span data-icon="target"></span><div class="t" style="color:var(--cream)">Nâng chất lượng phương án, tình huống diễn tập</div></div></div>
-  <div class="el cell row" data-a="pop" style="left:968px;top:266px;width:410px;height:203px"><div class="n mont t-gold">03</div><div style="color:#f3c653"><span data-icon="group"></span><div class="t" style="color:var(--cream)">Diễn tập tổng hợp, chỉ huy và hiệp đồng</div></div></div>
-  <div class="el cell row" data-a="pop" style="left:1402px;top:266px;width:410px;height:203px"><div class="n mont t-gold">04</div><div style="color:#f3c653"><span data-icon="person"></span><div class="t" style="color:var(--cream)">Xây dựng đội ngũ cán bộ huấn luyện</div></div></div>
-  <div class="el cell row" data-a="pop" style="left:317px;top:501px;width:410px;height:203px"><div class="n mont t-gold">05</div><div style="color:#f3c653"><span data-icon="check"></span><div class="t" style="color:var(--cream)">Đổi mới kiểm tra, đánh giá, rút kinh nghiệm</div></div></div>
-  <div class="el cell row" data-a="pop" style="left:751px;top:501px;width:410px;height:203px"><div class="n mont t-gold">06</div><div style="color:#f3c653"><span data-icon="vr"></span><div class="t" style="color:var(--cream)">Ứng dụng KHCN, hiện đại hóa điều kiện</div></div></div>
-  <div class="el cell row" data-a="pop" style="left:1185px;top:501px;width:410px;height:203px"><div class="n mont t-gold">07</div><div style="color:#f3c653"><span data-icon="shield"></span><div class="t" style="color:var(--cream)">Bảo đảm điều kiện, chiến sĩ toàn diện</div></div></div>
+  <div class="el cell row" data-a="pop" data-d=".5" style="left:100px;top:266px;width:410px;height:203px"><div class="n mont t-gold">01</div><div style="color:#f3c653"><span data-icon="doc"></span><div class="t" style="color:var(--cream)">Đổi mới tư duy, nội dung, phương pháp huấn luyện</div></div></div>
+  <div class="el cell row" data-a="pop" data-d=".75" style="left:534px;top:266px;width:410px;height:203px"><div class="n mont t-gold">02</div><div style="color:#f3c653"><span data-icon="target"></span><div class="t" style="color:var(--cream)">Nâng chất lượng phương án, tình huống diễn tập</div></div></div>
+  <div class="el cell row" data-a="pop" data-d="1" style="left:968px;top:266px;width:410px;height:203px"><div class="n mont t-gold">03</div><div style="color:#f3c653"><span data-icon="group"></span><div class="t" style="color:var(--cream)">Diễn tập tổng hợp, chỉ huy và hiệp đồng</div></div></div>
+  <div class="el cell row" data-a="pop" data-d="1.25" style="left:1402px;top:266px;width:410px;height:203px"><div class="n mont t-gold">04</div><div style="color:#f3c653"><span data-icon="person"></span><div class="t" style="color:var(--cream)">Xây dựng đội ngũ cán bộ huấn luyện</div></div></div>
+  <div class="el cell row" data-a="pop" data-d="1.5" style="left:317px;top:501px;width:410px;height:203px"><div class="n mont t-gold">05</div><div style="color:#f3c653"><span data-icon="check"></span><div class="t" style="color:var(--cream)">Đổi mới kiểm tra, đánh giá, rút kinh nghiệm</div></div></div>
+  <div class="el cell row" data-a="pop" data-d="1.75" style="left:751px;top:501px;width:410px;height:203px"><div class="n mont t-gold">06</div><div style="color:#f3c653"><span data-icon="vr"></span><div class="t" style="color:var(--cream)">Ứng dụng KHCN, hiện đại hóa điều kiện</div></div></div>
+  <div class="el cell row" data-a="pop" data-d="2" style="left:1185px;top:501px;width:410px;height:203px"><div class="n mont t-gold">07</div><div style="color:#f3c653"><span data-icon="shield"></span><div class="t" style="color:var(--cream)">Bảo đảm điều kiện, chiến sĩ toàn diện</div></div></div>
 
-  <div class="el band mid" data-a="wipe" data-d="1.6" data-icon="star" style="top:820px"><span>TRIỂN KHAI ĐỒNG BỘ – HIỆU QUẢ LÀ THƯỚC ĐO CAO NHẤT</span></div>
+  <div class="el band mid" data-a="wipe" data-d="2.5" data-icon="star" style="top:820px"><span>TRIỂN KHAI ĐỒNG BỘ – HIỆU QUẢ LÀ THƯỚC ĐO CAO NHẤT</span></div>
 </section>
 
 <!-- =====================================================
@@ -320,7 +315,7 @@
 </section>
 
 <!-- =====================================================
-     11 · GIẢI PHÁP 03 & 04
+     11 · GIẢI PHÁP 03 & 04 (sơ đồ hiệp đồng: 3 nút ảnh tròn + tâm "Hiệp đồng")
      ===================================================== -->
 <section class="slide" data-chrome="logo footer" data-prog="III">
   <div class="bg" style="background-image:url(assets/nenA.avif)"></div>
@@ -337,16 +332,36 @@
     <div class="badge"><span>04</span></div><div class="h t-pale">Xây dựng đội ngũ cán bộ huấn luyện có năng lực</div><div class="p">Chọn, bồi dưỡng cán bộ giỏi chuyên môn, giàu kinh nghiệm; gắn trách nhiệm người chỉ huy với chất lượng huấn luyện.</div>
   </div>
 
-  <!-- Sơ đồ hiệp đồng: 3 đường nét đứt + 3 vòng tròn -->
-  <svg class="el" data-a="fade" data-d="1.3" style="left:1190px;top:360px;width:520px;height:322px;opacity:.8" viewBox="0 0 520 322" fill="none" stroke="#f3c653" stroke-width="3" stroke-dasharray="8 8"><path d="M261 1 1 321M259 1 519 321M0 320h520"/></svg>
-  <div class="el node gold" data-a="pop" data-d=".9" style="left:1330px;top:240px;width:240px;height:240px">CẢNH SÁT ĐẶC NHIỆM</div>
-  <div class="el node dark" data-a="pop" data-d="1.1" style="left:1070px;top:560px;width:240px;height:240px">CÔNG AN ĐỊA PHƯƠNG</div>
-  <div class="el node dark" data-a="pop" data-d="1.25" style="left:1590px;top:560px;width:240px;height:240px">ĐƠN VỊ NGHIỆP VỤ</div>
-  <div class="el pf c sh-sm" data-a="up" data-d="1.7" style="left:1070px;top:880px;width:760px"><span class="t-pale" style="font-weight:700;font-style:italic;font-size:30px;line-height:1.3">Chuyển hóa năng lực cá nhân thành sức mạnh tập thể</span></div>
+  <!-- Đường nối: tam giác nét đứt giữa 3 nút + 3 nét liền từ tâm ra -->
+  <svg class="el" data-a="fade" data-d="1.6" style="left:0;top:0;width:1920px;height:1080px" viewBox="0 0 1920 1080" fill="none" stroke="#f3c653">
+    <path d="M1425 332 1162 690M1425 332 1688 690M1162 690h526" stroke-width="2" stroke-dasharray="8 8" opacity=".55"/>
+    <path d="M1425 585V372M1425 585 1162 690M1425 585 1688 690" stroke-width="3" opacity=".95"/>
+  </svg>
+  <div class="el halo" style="left:1275px;top:435px;width:300px;height:300px;background:radial-gradient(closest-side,rgba(251,227,154,.45),rgba(243,198,83,0))"></div>
+
+  <!-- Nút ảnh: ảnh hiện trước, chữ hiện sau (thay ảnh: assets/photo11a/b/c.jpg) -->
+  <div class="el pnode" style="left:1275px;top:182px;width:300px;height:300px">
+    <div class="ring" data-a="fade" data-d=".9"></div>
+    <div class="ph" data-a="zoom" data-d=".9" style="left:12px;top:12px;width:276px;height:276px;border-width:7px"><img src="assets/photo11a.jpg" alt=""></div>
+    <div class="lb" data-a="up" data-d="1.4" style="top:200px;font-size:22px"><span class="t-lg">CẢNH SÁT<br>ĐẶC NHIỆM</span></div>
+  </div>
+  <div class="el pnode" style="left:1012px;top:540px;width:300px;height:300px">
+    <div class="ring" data-a="fade" data-d="1.1"></div>
+    <div class="ph" data-a="zoom" data-d="1.1" style="left:12px;top:12px;width:276px;height:276px;border-width:7px"><img src="assets/photo11b.jpg" alt=""></div>
+    <div class="lb" data-a="up" data-d="1.6" style="top:200px;font-size:22px"><span class="t-lg">CÔNG AN<br>ĐỊA PHƯƠNG</span></div>
+  </div>
+  <div class="el pnode" style="left:1538px;top:540px;width:300px;height:300px">
+    <div class="ring" data-a="fade" data-d="1.3"></div>
+    <div class="ph" data-a="zoom" data-d="1.3" style="left:12px;top:12px;width:276px;height:276px;border-width:7px"><img src="assets/photo11c.jpg" alt=""></div>
+    <div class="lb" data-a="up" data-d="1.8" style="top:200px;font-size:22px"><span class="t-lg">ĐƠN VỊ<br>NGHIỆP VỤ</span></div>
+  </div>
+  <div class="el hub" data-a="pop" data-d="2" style="left:1366px;top:526px;width:118px;height:118px;font-size:19px">HIỆP<br>ĐỒNG</div>
+
+  <div class="el pf c sh-sm" data-a="up" data-d="2.3" style="left:1070px;top:900px;width:760px"><span class="t-pale" style="font-weight:700;font-style:italic;font-size:30px;line-height:1.3">Chuyển hóa năng lực cá nhân thành sức mạnh tập thể</span></div>
 </section>
 
 <!-- =====================================================
-     12 · GIẢI PHÁP 05 – VÒNG CẢI TIẾN
+     12 · GIẢI PHÁP 05 – VÒNG CẢI TIẾN (4 nút ảnh tròn)
      ===================================================== -->
 <section class="slide" data-chrome="logo footer" data-prog="III">
   <div class="bg" style="background-image:url(assets/nenA.avif)"></div>
@@ -357,21 +372,40 @@
     <span class="tt t-gold sh-lg">ĐỔI MỚI KIỂM TRA, ĐÁNH GIÁ, RÚT KINH NGHIỆM</span>
   </div>
 
-  <div class="el" data-a="zoom" data-d=".3" style="left:310px;top:370px;width:460px;height:460px">
-    <div class="el spin" style="inset:0;border-radius:50%;border:3px dashed rgba(243,198,83,.7)"></div>
+  <div class="el" data-a="zoom" data-d=".3" style="left:265px;top:345px;width:510px;height:510px">
+    <div class="el spin" style="inset:0;border-radius:50%;border:2.5px dashed rgba(243,198,83,.85)"></div>
+    <div class="el" style="inset:28px;border-radius:50%;border:2.5px solid rgba(243,198,83,.24)"></div>
   </div>
-  <div class="el mont c sh-lg" data-a="fade" data-d=".5" style="left:420px;top:564px;width:240px"><span class="t-gold" style="font-weight:800;font-size:30px;line-height:1.15">VÒNG<br>CẢI TIẾN</span></div>
-  <div class="el node gold" data-a="pop" data-d=".8" style="left:440px;top:270px;width:200px;height:200px;font-size:22px">HUẤN LUYỆN, DIỄN TẬP</div>
-  <div class="el node dark" data-a="pop" data-d="1" style="left:670px;top:500px;width:200px;height:200px;font-size:22px">ĐÁNH GIÁ THỰC CHẤT</div>
-  <div class="el node dark" data-a="pop" data-d="1.2" style="left:440px;top:730px;width:200px;height:200px;font-size:22px">RÚT KINH NGHIỆM</div>
-  <div class="el node dark" data-a="pop" data-d="1.4" style="left:210px;top:500px;width:200px;height:200px;font-size:22px">ĐỔI MỚI NỘI DUNG, PHƯƠNG PHÁP</div>
+  <div class="el hub" data-a="pop" data-d=".5" style="left:445px;top:525px;width:150px;height:150px;font-size:23px;box-shadow:0 0 34px rgba(243,198,83,.6)">VÒNG<br>CẢI TIẾN</div>
 
-  <div class="el t-pale up" data-a="up" data-d="1.2" style="left:1060px;top:280px;font:600 26px/1.3 'Be Vietnam Pro';letter-spacing:.14em">TIÊU CHÍ ĐÁNH GIÁ</div>
-  <div class="el bul" data-a="left" data-d="1.4" style="left:1060px;top:340px;width:760px">Năng lực xử lý tình huống thực tế</div>
-  <div class="el bul" data-a="left" data-d="1.55" style="left:1060px;top:420px;width:760px">Bản lĩnh, kỷ luật của cán bộ, chiến sĩ</div>
-  <div class="el bul" data-a="left" data-d="1.7" style="left:1060px;top:500px;width:760px">Khả năng chỉ huy và hiệp đồng</div>
-  <div class="el bul" data-a="left" data-d="1.85" style="left:1060px;top:580px;width:760px">Không chỉ căn cứ điểm số hay kết quả hoàn thành nội dung</div>
-  <div class="el pf sh-sm" data-a="up" data-d="2.2" style="left:1060px;top:700px;width:760px"><span class="t-pale" style="font-weight:700;font-style:italic;font-size:32px;line-height:1.35">Sau mỗi đợt: chỉ rõ ưu điểm - hạn chế - nguyên nhân - giải pháp khắc phục</span></div>
+  <!-- Nút ảnh: ảnh hiện trước, chữ hiện sau (thay ảnh: assets/photo12a/b/c/d.jpg) -->
+  <div class="el pnode solid" style="left:410px;top:235px;width:220px;height:220px">
+    <div class="ring" data-a="zoom" data-d=".8"></div>
+    <div class="ph" data-a="zoom" data-d=".8" style="left:10px;top:10px;width:200px;height:200px"><img src="assets/photo12a.jpg" alt=""></div>
+    <div class="lb" data-a="up" data-d="1.2" style="top:116px;font-size:17px"><span class="t-lg">HUẤN LUYỆN,<br>DIỄN TẬP</span></div>
+  </div>
+  <div class="el pnode solid" style="left:675px;top:500px;width:200px;height:200px">
+    <div class="ring" data-a="zoom" data-d="1"></div>
+    <div class="ph" data-a="zoom" data-d="1" style="left:10px;top:10px;width:180px;height:180px"><img src="assets/photo12b.jpg" alt=""></div>
+    <div class="lb" data-a="up" data-d="1.4" style="top:104px;font-size:17px"><span class="t-lg">ĐÁNH GIÁ<br>THỰC CHẤT</span></div>
+  </div>
+  <div class="el pnode solid" style="left:420px;top:755px;width:200px;height:200px">
+    <div class="ring" data-a="zoom" data-d="1.2"></div>
+    <div class="ph" data-a="zoom" data-d="1.2" style="left:10px;top:10px;width:180px;height:180px"><img src="assets/photo12c.jpg" alt=""></div>
+    <div class="lb" data-a="up" data-d="1.6" style="top:104px;font-size:17px"><span class="t-lg">RÚT KINH<br>NGHIỆM</span></div>
+  </div>
+  <div class="el pnode solid" style="left:165px;top:500px;width:200px;height:200px">
+    <div class="ring" data-a="zoom" data-d="1.4"></div>
+    <div class="ph" data-a="zoom" data-d="1.4" style="left:10px;top:10px;width:180px;height:180px"><img src="assets/photo12d.jpg" alt=""></div>
+    <div class="lb" data-a="up" data-d="1.8" style="top:108px;font-size:14px"><span class="t-lg">ĐỔI MỚI NỘI DUNG,<br>PHƯƠNG PHÁP</span></div>
+  </div>
+
+  <div class="el mont" data-a="up" data-d="1.4" style="left:1000px;top:236px;font-weight:700;font-size:24px;line-height:1.2;letter-spacing:.16em;color:#f3c653">TIÊU CHÍ ĐÁNH GIÁ</div>
+  <div class="el crit" data-a="left" data-d="1.6" style="left:1000px;top:281px;height:86px"><b class="t-lg">01</b><span>Năng lực xử lý tình huống thực tế</span></div>
+  <div class="el crit" data-a="left" data-d="1.75" style="left:1000px;top:383px;height:86px"><b class="t-lg">02</b><span>Bản lĩnh, kỷ luật của cán bộ, chiến sĩ</span></div>
+  <div class="el crit" data-a="left" data-d="1.9" style="left:1000px;top:485px;height:86px"><b class="t-lg">03</b><span>Khả năng chỉ huy và hiệp đồng</span></div>
+  <div class="el crit" data-a="left" data-d="2.05" style="left:1000px;top:587px;height:110px"><b class="t-lg">04</b><span>Không chỉ căn cứ điểm số hay kết quả hoàn thành nội dung</span></div>
+  <div class="el pf" data-a="up" data-d="2.4" style="left:1000px;top:713px;width:772px;height:98px;padding:0 28px 0 24px;display:flex;align-items:center;border-radius:14px;background:linear-gradient(180deg,#fbe39a,#f3c653);color:var(--wine);font-weight:700;font-style:italic;font-size:24px;line-height:1.3">Sau mỗi đợt: chỉ rõ ưu điểm – hạn chế – nguyên nhân – giải pháp khắc phục</div>
 </section>
 
 <!-- =====================================================
@@ -389,7 +423,7 @@
   <div class="el" data-a="zoom" data-d=".6" style="left:690px;top:240px;width:550px;height:340px;border-radius:12px;box-shadow:var(--glow)"></div>
   <div class="el" data-a="zoom" data-d=".8" style="left:1280px;top:240px;width:550px;height:340px;border-radius:12px;box-shadow:var(--glow)"></div>
   <img class="el" data-a="zoom" data-d=".4" src="assets/photo13a.jpg" alt="" style="left:82px;top:222px;width:586px;height:376px;clip-path:inset(18px round 12px)">
-  <img class="el" data-a="zoom" data-d=".6" src="assets/photo13b.jpg" alt="" style="left:672px;top:222px;width:586px;height:376px;clip-path:inset(18px round 12px)">
+  <img class="el" data-a="zoom" data-d=".6" src="assets/photo13b.jpg" alt="" style="left:690px;top:240px;width:550px;height:340px;border-radius:12px">
   <img class="el" data-a="zoom" data-d=".8" src="assets/photo13c.jpg" alt="" style="left:1262px;top:222px;width:586px;height:376px;clip-path:inset(18px round 12px)">
   <div class="el card glass" data-a="up" data-d="1" style="left:100px;top:610px;width:550px;height:257px">
     <div class="h t-pale" style="margin-top:-.3em">Công nghệ mô phỏng,<br>thực tế ảo</div><div class="p">Nâng cao tư duy, khả năng xử lý tình huống trong môi trường an toàn.</div>
@@ -425,7 +459,7 @@
 </section>
 
 <!-- =====================================================
-     15 · NGUYÊN TẮC "NĂM LẤY"
+     15 · NGUYÊN TẮC "NĂM LẤY" (bậc thang 5 ảnh)
      ===================================================== -->
 <section class="slide" data-chrome="logo footer" data-prog="III">
   <div class="bg" style="background-image:url(assets/nenB.avif)"></div>
@@ -435,22 +469,19 @@
     <span class="lb t-pale">NGUYÊN TẮC TRIỂN KHAI</span>
     <span class="tt t-gold sh-lg">TRIỂN KHAI ĐỒNG BỘ – “NĂM LẤY”</span>
   </div>
-  <div class="el block" data-a="drop" data-d=".4" style="left:200px;top:240px;width:1520px;height:110px;background:var(--pale);box-shadow:var(--glow)">
-    <div class="k">THƯỚC ĐO CAO NHẤT</div>
-    <div class="v"><span data-icon="chevL"></span>Lấy hiệu quả thực hiện nhiệm vụ<span data-icon="chevR"></span></div>
-  </div>
-  <div class="el card dark" data-a="up" data-d=".9" style="left:200px;top:380px;width:487px;height:300px;border:1.5px solid rgba(255,248,230,.28)"><div class="h t-pale">TRUNG TÂM</div><div class="p">Lấy con người làm trung tâm</div></div>
-  <div class="el card dark" data-a="up" data-d="1.05" style="left:717px;top:380px;width:487px;height:300px;border:1.5px solid rgba(255,248,230,.28)"><div class="h t-pale">THEN CHỐT</div><div class="p">Lấy chỉ huy và hiệp đồng làm then chốt</div></div>
-  <div class="el card dark" data-a="up" data-d="1.2" style="left:1233px;top:380px;width:487px;height:300px;border:1.5px solid rgba(255,248,230,.28)"><div class="h t-pale">ĐỘNG LỰC</div><div class="p">Lấy khoa học công nghệ làm động lực</div></div>
-  <div class="el block" data-a="up" data-d="1.6" style="left:200px;top:710px;width:1520px;height:110px;background:#fbf6ea;border:3px solid #f3c653">
-    <div class="k">NỀN TẢNG</div>
-    <div class="v"><span data-icon="chevL"></span>Lấy huấn luyện thực tiễn<span data-icon="chevR"></span></div>
-  </div>
-  <div class="el stars" data-a="wipe" data-d="2" style="left:600px;top:860px;width:720px"></div>
+  <div class="el mont" data-a="left" data-d=".3" style="left:100px;top:236px;font-weight:700;font-size:24px;line-height:1.2;letter-spacing:.12em;color:#fbe39a">TỪ NỀN TẢNG ĐẾN THƯỚC ĐO CAO NHẤT</div>
+  <div class="el" data-a="draw" data-d=".5" style="left:100px;top:280px;width:120px;height:4px;background:#fbe39a"></div>
+
+  <!-- 5 bậc ảnh thấp → cao (thay ảnh: assets/photo15a…e.jpg) -->
+  <div class="el step" data-a="up" data-d=".6" style="left:100px;top:540px;height:400px"><img src="assets/photo15a.jpg" alt=""><div class="no"><span class="t-gold">01</span></div><div class="tx"><div class="h"><span class="t-lg">NỀN TẢNG</span></div><div class="p">Lấy huấn luyện thực tiễn làm nền tảng</div></div></div>
+  <div class="el step" data-a="up" data-d=".85" style="left:449px;top:455px;height:485px"><img src="assets/photo15b.jpg" alt=""><div class="no"><span class="t-gold">02</span></div><div class="tx"><div class="h"><span class="t-lg">TRUNG TÂM</span></div><div class="p">Lấy con người làm trung tâm</div></div></div>
+  <div class="el step" data-a="up" data-d="1.1" style="left:798px;top:370px;height:570px"><img src="assets/photo15c.jpg" alt=""><div class="no"><span class="t-gold">03</span></div><div class="tx"><div class="h"><span class="t-lg">THEN CHỐT</span></div><div class="p">Lấy chỉ huy và hiệp đồng làm then chốt</div></div></div>
+  <div class="el step" data-a="up" data-d="1.35" style="left:1147px;top:285px;height:655px"><img src="assets/photo15d.jpg" alt=""><div class="no"><span class="t-gold">04</span></div><div class="tx"><div class="h"><span class="t-lg">ĐỘNG LỰC</span></div><div class="p">Lấy khoa học công nghệ làm động lực</div></div></div>
+  <div class="el step top" data-a="up" data-d="1.6" style="left:1496px;top:200px;height:740px"><img src="assets/photo15e.jpg" alt=""><div class="no"><span class="t-gold">05</span></div><div class="tx"><div class="h" style="font-size:28px"><span class="t-lg">THƯỚC ĐO<br>CAO NHẤT</span></div><div class="p">Lấy hiệu quả thực hiện nhiệm vụ</div></div></div>
 </section>
 
 <!-- =====================================================
-     16 · KIẾN NGHỊ, ĐỀ XUẤT
+     16 · KIẾN NGHỊ, ĐỀ XUẤT (4 ô ảnh phủ chữ)
      ===================================================== -->
 <section class="slide" data-chrome="logo footer" data-prog="IV">
   <div class="bg" style="background-image:url(assets/nenA.avif)"></div>
@@ -460,18 +491,11 @@
     <span class="lb t-pale">IV. KIẾN NGHỊ, ĐỀ XUẤT</span>
     <span class="tt t-gold sh-lg">KIẾN NGHỊ VỚI ĐẢNG ỦY, LÃNH ĐẠO BỘ TƯ LỆNH</span>
   </div>
-  <div class="el card cream" data-a="zoom" data-d=".4" style="left:100px;top:240px;width:840px;height:340px">
-    <div class="badge"><span>01</span></div><div class="h">Tổ chức tập huấn, diễn tập chuyên sâu,<br>liên lực lượng</div><div class="p">Tạo điều kiện trao đổi kinh nghiệm, kiểm tra khả năng phối hợp, nâng cao năng lực tổ chức thực hiện.</div>
-  </div>
-  <div class="el card cream" data-a="zoom" data-d=".6" style="left:980px;top:240px;width:840px;height:340px">
-    <div class="badge"><span>02</span></div><div class="h">Đầu tư thao trường, trang thiết bị, công nghệ mô phỏng</div><div class="p">Nâng cấp bãi tập, khu huấn luyện tổng hợp, mô hình học cụ; ứng dụng mô phỏng, thực tế ảo.</div>
-  </div>
-  <div class="el card cream" data-a="zoom" data-d=".8" style="left:100px;top:610px;width:840px;height:340px">
-    <div class="badge"><span>03</span></div><div class="h">Cơ chế bảo đảm quân số, thời gian huấn luyện</div><div class="p">Duy trì huấn luyện chuyên sâu thường xuyên, liên tục; không gián đoạn, không hình thức.</div>
-  </div>
-  <div class="el card cream" data-a="zoom" data-d="1" style="left:980px;top:610px;width:840px;height:340px">
-    <div class="badge"><span>04</span></div><div class="h">Xây dựng đội ngũ cán bộ huấn luyện, chỉ huy</div><div class="p">Chú trọng bồi dưỡng cán bộ trẻ, tạo nguồn kế cận đáp ứng yêu cầu xây dựng lực lượng.</div>
-  </div>
+  <!-- Thay ảnh: assets/photo16a…d.jpg -->
+  <div class="el kcell" data-a="zoom" data-d=".4" style="left:100px;top:240px"><img class="kb" src="assets/photo16a.jpg" alt=""><div class="tx"><div class="nb"><b>01</b><i></i><span>KIẾN NGHỊ 01</span></div><div class="h"><span class="t-lg">Tổ chức tập huấn, diễn tập chuyên sâu, liên lực lượng</span></div><div class="p">Tạo điều kiện trao đổi kinh nghiệm, kiểm tra khả năng phối hợp, nâng cao năng lực tổ chức thực hiện.</div></div></div>
+  <div class="el kcell" data-a="zoom" data-d=".6" style="left:980px;top:240px"><img class="kb" src="assets/photo16b.jpg" alt=""><div class="tx"><div class="nb"><b>02</b><i></i><span>KIẾN NGHỊ 02</span></div><div class="h"><span class="t-lg">Đầu tư thao trường, trang thiết bị, công nghệ mô phỏng</span></div><div class="p">Nâng cấp bãi tập, khu huấn luyện tổng hợp, mô hình học cụ; ứng dụng mô phỏng, thực tế ảo.</div></div></div>
+  <div class="el kcell" data-a="zoom" data-d=".8" style="left:100px;top:610px"><img class="kb" src="assets/photo16c.jpg" alt=""><div class="tx"><div class="nb"><b>03</b><i></i><span>KIẾN NGHỊ 03</span></div><div class="h"><span class="t-lg">Cơ chế bảo đảm quân số, thời gian huấn luyện</span></div><div class="p">Duy trì huấn luyện chuyên sâu thường xuyên, liên tục; không gián đoạn, không hình thức.</div></div></div>
+  <div class="el kcell" data-a="zoom" data-d="1" style="left:980px;top:610px"><img class="kb" src="assets/photo16d.jpg" alt=""><div class="tx"><div class="nb"><b>04</b><i></i><span>KIẾN NGHỊ 04</span></div><div class="h"><span class="t-lg">Xây dựng đội ngũ cán bộ huấn luyện, chỉ huy</span></div><div class="p">Chú trọng bồi dưỡng cán bộ trẻ, tạo nguồn kế cận đáp ứng yêu cầu xây dựng lực lượng.</div></div></div>
 </section>
 
 <!-- =====================================================
@@ -493,33 +517,48 @@
 </section>
 
 <!-- =====================================================
-     18 · LỜI CẢM ƠN (chia đôi: chữ bên trái, lưới 3 ảnh bên phải)
+     18 · NHỮNG HÌNH ẢNH DIỄN TẬP (lưới 6 ảnh phủ kín màn + bảng tiêu đề)
+     ===================================================== -->
+<section class="slide" data-chrome="logo footer" data-prog="V">
+  <div class="bg" style="background:#f3c653"></div>
+  <!-- Lưới 3 cột × 2 hàng, khe 6px màu vàng (thay ảnh: assets/photo18a…f.jpg) -->
+  <img class="el" data-a="fade" data-d=".1" src="assets/photo18a.jpg" alt="" style="left:0;top:0;width:636px;height:537px">
+  <img class="el" data-a="fade" data-d=".3" src="assets/photo18c.jpg" alt="" style="left:642px;top:0;width:636px;height:537px">
+  <img class="el" data-a="fade" data-d=".5" src="assets/photo18e.jpg" alt="" style="left:1284px;top:0;width:636px;height:537px">
+  <img class="el" data-a="fade" data-d=".2" src="assets/photo18b.jpg" alt="" style="left:0;top:543px;width:636px;height:537px">
+  <img class="el" data-a="fade" data-d=".4" src="assets/photo18d.jpg" alt="" style="left:642px;top:543px;width:636px;height:537px">
+  <img class="el" data-a="fade" data-d=".6" src="assets/photo18f.jpg" alt="" style="left:1284px;top:543px;width:636px;height:537px">
+  <!-- Lớp phủ: tông đỏ + tối đầu/cuối + tối giữa -->
+  <div class="bg" style="background:rgba(164,5,5,.22);mix-blend-mode:multiply"></div>
+  <div class="bg" style="background:linear-gradient(180deg,rgba(61,3,5,.75),rgba(61,3,5,0) 20%,rgba(61,3,5,0) 82%,rgba(61,3,5,.85))"></div>
+  <div class="bg" style="background:radial-gradient(closest-side,rgba(61,3,5,.55),rgba(61,3,5,0))"></div>
+
+  <div class="el c" data-a="zoom" data-d=".9" style="left:456px;top:377px;width:1009px;height:298px;background:rgba(122,10,15,.9);border:3px solid #f3c653;box-shadow:0 24px 60px rgba(0,0,0,.55)">
+    <div class="mont" style="margin-top:40px;font-weight:700;font-size:20px;line-height:1.2;letter-spacing:.28em;color:#f3c653">HÌNH ẢNH HOẠT ĐỘNG</div>
+    <div class="mont" style="margin-top:12px;filter:drop-shadow(0 4px 4px rgba(51,0,0,.6))"><span class="t-lg" style="font-weight:800;font-size:58px;line-height:1.22">NHỮNG HÌNH ẢNH DIỄN TẬP</span></div>
+    <div class="ornament" style="position:relative;margin:13px auto 0"><i style="left:182px"></i><b></b><i style="left:229px"></i></div>
+    <div class="tnr" style="margin-top:12px;font-style:italic;font-size:44px;line-height:1.15">Trong năm 2026</div>
+  </div>
+</section>
+
+<!-- =====================================================
+     19 · LỜI CẢM ƠN
      ===================================================== -->
 <section class="slide">
   <div class="bg" style="background-image:url(assets/nenA.avif)"></div>
   <div class="bg kb" style="background-image:url(assets/img_22c.avif);opacity:.16"></div>
   <div class="el dots" style="left:64px;top:126px"></div>
-  <div class="el dots" style="left:64px;top:870px"></div>
-  <div class="el halo breathe" style="left:100px;top:137px;width:800px;height:800px;opacity:.6"></div>
+  <div class="el dots" style="left:1700px;top:870px"></div>
+  <div class="el halo breathe" style="left:560px;top:-80px;width:800px;height:800px;opacity:.6"></div>
 
-  <!-- Khối lời cảm ơn: các dòng xếp trong một cột nên không thể đè nhau -->
-  <div class="el c" style="left:78px;top:337px;width:845px;display:flex;flex-direction:column;align-items:center;gap:13px">
-    <img data-a="drop" data-d=".2" src="assets/badge.png" alt="Huy hiệu" style="width:81px;height:92px;object-fit:contain">
-    <div class="mont" data-a="fade" data-d=".5" style="font-weight:700;font-size:15px;line-height:1.6;letter-spacing:.18em;color:#f3c653">BỘ TƯ LỆNH CẢNH SÁT CƠ ĐỘNG<br>ĐOÀN CẢNH SÁT ĐẶC NHIỆM SỐ 1</div>
-    <div class="mont sh-lg" data-a="zoom" data-d=".7"><span class="t-gold" style="font-weight:800;font-size:55px;line-height:1.22">XIN TRÂN TRỌNG CẢM ƠN!</span></div>
-    <div class="stars sm" data-a="wipe" data-d="1.1" style="position:relative;width:401px"></div>
-    <div class="pf sh-sm" data-a="up" data-d="1.3"><span class="t-pale" style="font-weight:700;font-style:italic;font-size:24px;line-height:1.35">Kính chúc các đồng chí lãnh đạo, các đồng chí đại biểu sức khỏe, <br>hạnh phúc và thành công</span></div>
-    <div class="up" data-a="fade" data-d="1.6" style="font:600 13.7px/1.3 'Be Vietnam Pro';letter-spacing:.08em">CHÚC HỘI NGHỊ THÀNH CÔNG TỐT ĐẸP!</div>
+  <img class="el" data-a="drop" data-d=".2" src="assets/badge.png" alt="Huy hiệu" style="left:883px;top:133px;width:154px;height:175px">
+  <div class="el mont c sh-lg" data-a="zoom" data-d=".7" style="left:160px;top:366px;width:1600px"><span class="t-gold" style="font-weight:800;font-size:104px;line-height:1.22">XIN TRÂN TRỌNG CẢM ƠN!</span></div>
+  <div class="el stars" data-a="wipe" data-d="1.2" style="left:580px;top:517px;width:760px"></div>
+  <!-- Hai dòng chúc xếp trong một khối cột nên không thể đè nhau trên điện thoại -->
+  <div class="el c" style="left:160px;top:595px;width:1600px;display:flex;flex-direction:column;align-items:center;gap:20px">
+    <div class="pf sh-sm" data-a="up" data-d="1.5" style="max-width:1300px"><span class="t-pale" style="font-weight:700;font-style:italic;font-size:38px;line-height:1.35">Kính chúc các đồng chí lãnh đạo, các đồng chí đại biểu sức khỏe, <br>hạnh phúc và thành công</span></div>
+    <div class="up" data-a="fade" data-d="2" style="font:600 26px/1.3 'Be Vietnam Pro';letter-spacing:.08em">CHÚC HỘI NGHỊ THÀNH CÔNG TỐT ĐẸP!</div>
   </div>
-
-  <!-- Đường chia vàng ở giữa -->
-  <div class="el" data-a="fade" data-d=".3" style="left:957px;top:110px;width:3px;height:860px;background:linear-gradient(180deg,rgba(243,198,83,0),rgba(243,198,83,.9) 50%,rgba(243,198,83,0))"></div>
-  <div class="el" data-a="pop" data-d=".6" style="left:952.5px;top:525.5px;width:12px;height:12px;background:#fbe39a;transform:rotate(45deg)"></div>
-
-  <!-- Lưới 3 ảnh (thay file assets/photo18a/b/c.jpg). Ảnh xuất có thêm bóng đổ nên lệch -30px/-16px và cắt theo khung -->
-  <div class="el" data-a="right" data-d=".4" style="left:1030px;top:110px;width:820px;height:470px;overflow:hidden;box-shadow:0 14px 30px rgba(38,0,0,.45)"><img class="el" src="assets/photo18a.jpg" alt="" style="left:-30px;top:-16px;width:880px;height:530px"></div>
-  <div class="el" data-a="up" data-d=".7" style="left:1030px;top:610px;width:398px;height:360px;overflow:hidden;box-shadow:0 14px 30px rgba(38,0,0,.45)"><img class="el" src="assets/photo18b.jpg" alt="" style="left:-30px;top:-16px;width:458px;height:420px"></div>
-  <div class="el" data-a="up" data-d=".85" style="left:1452px;top:610px;width:398px;height:360px;overflow:hidden;box-shadow:0 14px 30px rgba(38,0,0,.45)"><img class="el" src="assets/photo18c.jpg" alt="" style="left:-30px;top:-16px;width:458px;height:420px"></div>
 </section>
 
 </div>

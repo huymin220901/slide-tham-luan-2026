@@ -6,15 +6,15 @@
 
 ## 1. Dự án là gì
 
-Bản trình chiếu HTML 18 slide có hiệu ứng, dựng lại từ thiết kế Figma, dùng cho tham luận
+Bản trình chiếu HTML 19 slide có hiệu ứng, dựng lại từ thiết kế Figma, dùng cho tham luận
 "Giải pháp nâng cao chất lượng huấn luyện, diễn tập sát thực tế tác chiến"
 (Đoàn Cảnh sát đặc nhiệm số 1, Hội nghị tổng kết công tác 2026).
 
 - **Link trình chiếu (GitHub Pages):** https://huymin220901.github.io/slide-tham-luan-2026/
 - **Repo:** https://github.com/huymin220901/slide-tham-luan-2026 (công khai, nhánh `main`; Pages build từ thư mục gốc `main`)
 - **Bản cũ trên claude.ai:** https://claude.ai/artifact/QMXAL9tR6aEB6eikmR6SoU. Bản này **không** tự đồng bộ với repo; nếu cần cập nhật thì phải đăng lại thủ công.
-- **Nguồn thiết kế:** Figma file key `19K1M6yfGbXw8zi2aVo7KR`, trang `Animation` (id `133:11905`), section `133:11906` ("Bản B · Nhiều hình ảnh").
-- **Phiên bản hiện tại:** **v2** (tag `v2` trên GitHub, 05/12/2026). Lịch sử xem mục 10.
+- **Nguồn thiết kế:** Figma file key `19K1M6yfGbXw8zi2aVo7KR`, trang `Animation` (id `133:11905`), section **`363:2056` ("Ver 02")** từ v3. Section cũ `133:11906` ("Bản B · Nhiều hình ảnh") là nguồn của v1, v2.
+- **Phiên bản hiện tại:** **v3** (tag `v3` trên GitHub, 06/12/2026). Lịch sử xem mục 10.
 
 **Nguyên tắc đã thống nhất với người dùng ("kết hợp"):**
 - Toàn bộ **chữ là chữ thật trong HTML**, sửa trực tiếp trong `index.html`.
@@ -87,30 +87,33 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 
 ## 5. Bản đồ slide ↔ Figma
 
-| # | Nội dung | Frame Figma |
+| # | Nội dung | Frame Figma (section Ver 02) |
 |---|---|---|
-| 01 | Bìa | 133:12208 |
-| 02 | Người trình bày (khung chân dung đang trống) | 133:12238 |
-| 03 | Đặt vấn đề (ảnh khung viền vàng bên phải) | 335:8166 |
-| 04 | Thông điệp cốt lõi (so sánh 2 thẻ) | 133:11935 |
-| 05 | Bố cục tham luận (mục lục I–V) | 133:11963 |
-| 06 | Ba yêu cầu mới (3 thẻ có ảnh trên đầu) | 329:7715 |
-| 07 | Câu nhấn (trích dẫn) | 133:11999 |
-| 08 | Năm hạn chế (+ 3 ảnh) | 133:12009 |
-| 09 | Bảy nhóm giải pháp (7 ô lưới) | 133:12027 |
-| 10 | Giải pháp 01 & 02 (2 thẻ có ảnh trên đầu) | 336:8348 |
-| 11 | Giải pháp 03 & 04 (sơ đồ 3 vòng) | 133:12052 |
-| 12 | Giải pháp 05 (vòng cải tiến) | 133:12074 |
-| 13 | Giải pháp 06 (3 khung ảnh) | 133:12101 |
-| 14 | Giải pháp 07 (ảnh 2 chiến sĩ) | 133:12114 |
-| 15 | Nguyên tắc "Năm lấy" | 133:12132 |
-| 16 | Kiến nghị, đề xuất (4 thẻ) | 133:12164 |
-| 17 | Quyết tâm thực hiện (ảnh xe + nền đỏ mờ dần) | 133:12175 |
-| 18 | Lời cảm ơn (chia đôi: chữ trái, lưới 3 ảnh phải) | 340:1122 |
+| 01 | Bìa | 363:2418 |
+| 02 | Người trình bày (khung chân dung đang trống) | 363:2382 |
+| 03 | Đặt vấn đề (ảnh khung viền vàng bên phải) | 363:2354 |
+| 04 | Thông điệp cốt lõi (2 cặp: "Không phải" → "Mà là" có ảnh) | 370:8476 |
+| 05 | Bố cục tham luận (mục lục I–V) | 363:2310 |
+| 06 | Ba yêu cầu mới (3 thẻ có ảnh trên đầu) | 363:2272 |
+| 07 | Câu nhấn (trích dẫn) | 363:2262 |
+| 08 | Năm hạn chế (+ 3 ảnh) | 363:2244 |
+| 09 | Bảy nhóm giải pháp (7 ô lưới, hiện lần lượt) | 363:2229 |
+| 10 | Giải pháp 01 & 02 (2 thẻ có ảnh trên đầu) | 363:2199 |
+| 11 | Giải pháp 03 & 04 (3 nút ảnh tròn + tâm "Hiệp đồng") | 363:8145 |
+| 12 | Giải pháp 05 (vòng cải tiến, 4 nút ảnh tròn + ô tiêu chí) | 373:8652 |
+| 13 | Giải pháp 06 (3 khung ảnh) | 363:2137 |
+| 14 | Giải pháp 07 (ảnh 2 chiến sĩ) | 363:2119 |
+| 15 | Nguyên tắc "Năm lấy" (bậc thang 5 ảnh) | 373:9211 |
+| 16 | Kiến nghị, đề xuất (4 ô ảnh phủ chữ) | 363:8226 |
+| 17 | Quyết tâm thực hiện (ảnh xe + nền đỏ mờ dần) | 363:2057 |
+| 18 | Những hình ảnh diễn tập (lưới 6 ảnh + bảng tiêu đề) | 363:4540 |
+| 19 | Lời cảm ơn (căn giữa) | 363:8033 |
 
 Ảnh ↔ node: xem `figma-assets.json`.
 - `mode:"render"` xuất nguyên lớp qua `/v1/images`.
 - `mode:"fill"` lấy ảnh gốc của lớp (giữ nền trong suốt) qua `/v1/files/{key}/nodes` + `/v1/files/{key}/images`.
+- Các mục thêm ở v3 trỏ vào section Ver 02; mục cũ (photo3, photo6b, photo8*, photo10b, photo13a/c, photo17, nền…) vẫn trỏ section cũ vì ảnh không đổi.
+- Ảnh v3 được cắt sẵn đúng khung (vùng hiển thị theo `scaleMode` FILL = cover giữa, CROP = theo `imageTransform`), cỡ 1,5× khung, JPG chất lượng 74. Ảnh nút tròn (slide 11, 12) và bậc thang (slide 15) dùng mode `fill` nên tải lại sẽ là ảnh gốc chưa cắt; HTML dùng `object-fit:cover` nên vẫn hiển thị được, nhưng khung cắt có thể lệch so với Figma.
 
 ## 6. Bẫy khi lấy ảnh từ Figma (quan trọng)
 1. **Ảnh xuất bị phẳng nền trắng.** Ảnh xuất qua Figma MCP `download_assets` từ các lớp có image fill / mask thường bị trộn lên nền trắng (mất alpha). Áp dụng cho huy chương, khung ảnh, huy hiệu, thanh tiến trình, ảnh tách nền.
@@ -125,7 +128,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 
 ## 7. Triển khai
 - Đẩy lên `main` thì GitHub Pages tự build sau khoảng 1–2 phút.
-- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=7, deck v=4) để trình duyệt không trộn bản cũ với bản mới.
+- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=8, deck v=4) để trình duyệt không trộn bản cũ với bản mới.
 - Ảnh xem trước link: thẻ `og:*` / `twitter:*` trong `<head>` trỏ tới `thumbnail.jpg` bằng URL tuyệt đối của Pages. Đổi tên miền thì sửa các thẻ này.
 - Commit message tiếng Việt, mô tả ngắn thay đổi.
 
@@ -137,7 +140,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 5. Kiểm tra mọi đường dẫn `assets/...` đều tồn tại.
 
 ## 9. Việc còn mở / ghi chú
-- Comment trong Figma ("Update lại phần này"…) là yêu cầu cập nhật từ người dùng. Đọc bằng `get_comments` (chưa resolve); vị trí comment cho biết slide nào.
+- Comment trong Figma ("Update lại phần này"…) là yêu cầu cập nhật từ người dùng. Các comment trên section cũ (slide 9, 11, 16, trang kết, thêm slide hình ảnh) đã được giải quyết ở v3 qua thiết kế Ver 02. Đọc bằng `get_comments` (chưa resolve); vị trí comment cho biết slide nào.
 - Slide 2: khung chân dung đang để trống. Cách chèn ảnh có trong README (thay khối `.portrait-photo`).
 - Chữ không đồng bộ từ Figma: sửa chữ trong Figma thì phải sửa tay trong `index.html`.
 - `cap-nhat-anh-tu-figma.py` chưa chạy thử với token thật.
@@ -146,6 +149,21 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 ## 10. Lịch sử phiên bản
 
 Mỗi phiên bản lớn được gắn tag git. Muốn xem hoặc khôi phục bản cũ: `git checkout v1` (xem), `git checkout main` (quay lại).
+
+### v3 (06/12/2026, tag `v3`)
+Dựng lại theo section Figma mới "Ver 02" (`363:2056`), nay là 19 slide:
+- **Slide 4:** bố cục mới gồm 2 cặp. Thẻ tối "Không phải" (chữ gạch ngang) → nút mũi tên → thẻ kem "Mà là" có ảnh bên trái (`.np`, `.nparr`, `.yes`; ảnh `photo4a/b.jpg`).
+- **Slide 11:** 3 nút ảnh tròn (`.pnode`, ảnh `photo11a/b/c.jpg`), tâm "Hiệp đồng" (`.hub`), tam giác nét đứt cùng 3 nét liền từ tâm. Ảnh hiện trước, chữ hiện sau (theo comment).
+- **Slide 12:** vòng cải tiến với 4 nút ảnh tròn (`.pnode.solid`, `photo12a–d.jpg`), tâm "Vòng cải tiến"; tiêu chí đánh giá thành 4 ô số (`.crit`) và ô kết luận nền vàng.
+- **Slide 15:** "Năm lấy" thành bậc thang 5 ảnh từ thấp đến cao (`.step`, `photo15a–e.jpg`), bậc 05 viền dày và có quầng sáng.
+- **Slide 16:** 4 ô ảnh phủ chữ (`.kcell`, `photo16a–d.jpg`, ảnh có Ken Burns), huy hiệu số vàng và nhãn "KIẾN NGHỊ 0x".
+- **Slide 18 (mới):** "Những hình ảnh diễn tập", gồm lưới 3×2 ảnh phủ kín màn (`photo18a–f.jpg`, khe vàng 6px), lớp phủ đỏ và bảng tiêu đề ở giữa.
+- **Slide 19:** lời cảm ơn trở lại bố cục căn giữa (như v1).
+- **Slide 3:** dòng "Yêu cầu đối với…" cỡ 30px ở `top:653`; 4 ô xuống `top:723`.
+- **Slide 5, 8:** số trong vòng tròn dùng chữ ánh kim `.t-lg` (gradient #fbe39a → #f3c653, class mới cùng kiểu `.t-gold`).
+- **Slide 6, 10, 13:** đổi ảnh (`photo6a`, `photo6c`, `photo10a`, `photo13b`). Ảnh giữa slide 13 nay cắt đúng khung, không còn lệch -18px.
+- **Slide 9:** 7 ô xuất hiện lần lượt, cách nhau 0,25 giây (theo comment).
+- **Slide 11:** huy hiệu số thẻ kính chuyển sang nền vàng, số đỏ rượu.
 
 ### v2 (05/12/2026, tag `v2`)
 Cập nhật theo các comment của người dùng trong Figma:

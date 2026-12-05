@@ -93,9 +93,9 @@
     },
     "photo13b.jpg": {
       "mode": "render",
-      "node": "133:12110",
+      "node": "I363:2146;11:45",
       "format": "jpg",
-      "scale": 2
+      "scale": 1.5
     },
     "photo13c.jpg": {
       "mode": "render",
@@ -137,9 +137,9 @@
     },
     "photo6a.jpg": {
       "mode": "render",
-      "node": "343:8674",
+      "node": "363:2282",
       "format": "jpg",
-      "scale": 2
+      "scale": 1.5
     },
     "photo6b.jpg": {
       "mode": "render",
@@ -149,15 +149,15 @@
     },
     "photo6c.jpg": {
       "mode": "render",
-      "node": "343:8666",
+      "node": "363:2302",
       "format": "jpg",
-      "scale": 2
+      "scale": 1.5
     },
     "photo10a.jpg": {
       "mode": "render",
-      "node": "343:8911",
+      "node": "363:2210",
       "format": "jpg",
-      "scale": 2
+      "scale": 1.5
     },
     "photo10b.jpg": {
       "mode": "render",
@@ -167,21 +167,147 @@
     },
     "photo18a.jpg": {
       "mode": "render",
-      "node": "340:1245",
+      "node": "363:4544",
       "format": "jpg",
-      "scale": 2
+      "scale": 1.5
     },
     "photo18b.jpg": {
       "mode": "render",
-      "node": "340:1262",
+      "node": "363:4545",
       "format": "jpg",
-      "scale": 2
+      "scale": 1.5
     },
     "photo18c.jpg": {
       "mode": "render",
-      "node": "343:8890",
+      "node": "363:4596",
       "format": "jpg",
-      "scale": 2
+      "scale": 1.5
+    },
+    "photo4a.jpg": {
+      "mode": "render",
+      "node": "370:8491",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo4b.jpg": {
+      "mode": "render",
+      "node": "370:8506",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo11a.jpg": {
+      "mode": "fill",
+      "node": "363:8163",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo11b.jpg": {
+      "mode": "fill",
+      "node": "363:8169",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo11c.jpg": {
+      "mode": "fill",
+      "node": "363:8175",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo12a.jpg": {
+      "mode": "fill",
+      "node": "373:8668",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo12b.jpg": {
+      "mode": "fill",
+      "node": "373:8673",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo12c.jpg": {
+      "mode": "fill",
+      "node": "373:8678",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo12d.jpg": {
+      "mode": "fill",
+      "node": "373:8683",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo15a.jpg": {
+      "mode": "fill",
+      "node": "373:9220",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo15b.jpg": {
+      "mode": "fill",
+      "node": "373:9226",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo15c.jpg": {
+      "mode": "fill",
+      "node": "373:9232",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo15d.jpg": {
+      "mode": "fill",
+      "node": "373:9238",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo15e.jpg": {
+      "mode": "fill",
+      "node": "373:9244",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo16a.jpg": {
+      "mode": "render",
+      "node": "I363:8233;34:44",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo16b.jpg": {
+      "mode": "render",
+      "node": "I363:8244;34:44",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo16c.jpg": {
+      "mode": "render",
+      "node": "I363:8255;34:44",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo16d.jpg": {
+      "mode": "render",
+      "node": "I363:8266;34:44",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo18d.jpg": {
+      "mode": "render",
+      "node": "363:4595",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo18e.jpg": {
+      "mode": "render",
+      "node": "363:4546",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo18f.jpg": {
+      "mode": "render",
+      "node": "363:4547",
+      "format": "jpg",
+      "scale": 1.5
     }
   }
 }
