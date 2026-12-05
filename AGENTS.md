@@ -122,14 +122,14 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
    - Ảnh có quầng sáng/bóng đổ (slide 3, 13, 18): bọc trong div đúng khung node (`overflow:hidden`, bo góc, `box-shadow` dựng lại bằng CSS), đặt ảnh lệch âm theo chênh lệch giữa render bounds và khung node (slide 3/13: -18px; slide 18: -30px/-16px).
    - Khung ảnh slide 13: ảnh xuất + `clip-path:inset(18px round 12px)` + div quầng sáng riêng phía sau.
    - Thanh tiến trình: dựng lại bằng HTML/CSS (không dùng ảnh).
-2. **Opacity của chính lớp bị bỏ khi xuất.** Lớp "Ảnh nền · Chìm" có opacity 16% (slide 1 là 22%), nên đặt `opacity:.16` trong HTML.
+2. **Opacity của chính lớp bị bỏ khi xuất.** Lớp "Ảnh nền · Chìm" có opacity 16% (slide 1 là 22%), nên đặt `opacity:.16` trong HTML. Lớp này còn dùng chế độ hòa trộn **Luminosity** và có lớp "Viền tối" (radial #a40505 0% → #7a0a0f 55%) phía trên. Trong HTML là `.bg.chim` (`mix-blend-mode:luminosity`) + `.bg.vig` ngay sau; thiếu hai thứ này nền trông nhạt hơn thiết kế.
 3. **Slide 17:** "Mask group" xuất ra bị mất mask. Nền đỏ dựng lại bằng `nenB.avif` + `mask-image: linear-gradient(90deg,#000 44%,transparent 64%)`.
 4. **AVIF qua `sips`:** ảnh PNG có alpha kích thước lớn có thể bị nén thành ảnh **trong suốt hoàn toàn**. Đã gặp với `soldier14`. Phải thu về ≤1400px (`sips -Z 1400`) trước khi chuyển. Sau khi chuyển, kiểm tra bằng canvas (đếm pixel alpha > 0).
 5. Vị trí ảnh xuất: dùng `absoluteRenderBounds` (gồm cả hiệu ứng/bóng) chứ không dùng khung node.
 
 ## 7. Triển khai
 - Đẩy lên `main` thì GitHub Pages tự build sau khoảng 1–2 phút.
-- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=10, deck v=5) để trình duyệt không trộn bản cũ với bản mới.
+- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=11, deck v=5) để trình duyệt không trộn bản cũ với bản mới.
 - Ảnh xem trước link: thẻ `og:*` / `twitter:*` trong `<head>` trỏ tới `thumbnail.jpg` bằng URL tuyệt đối của Pages. Đổi tên miền thì sửa các thẻ này.
 - Commit message tiếng Việt, mô tả ngắn thay đổi.
 

@@ -19,6 +19,9 @@ html,body{width:100%;height:100%;background:#1c0203;overflow:hidden;font-family:
 .slide.active{opacity:1;visibility:visible;z-index:2}
 .slide.leaving{opacity:1;visibility:visible;z-index:1}
 .bg{position:absolute;inset:0;background-size:cover;background-position:center}
+/* Ảnh nền chìm: hòa trộn kiểu Luminosity như Figma (ảnh chỉ góp độ sáng tối, giữ sắc đỏ của nền) + viền tối hình elip */
+.bg.chim{mix-blend-mode:luminosity}
+.bg.vig{background:radial-gradient(closest-side,rgba(164,5,5,0),rgba(122,10,15,.55))}
 .el{position:absolute}
 img.el{display:block}
 
