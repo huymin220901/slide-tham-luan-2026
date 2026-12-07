@@ -61,24 +61,6 @@
       "format": "png",
       "scale": 1
     },
-    "photo8a.jpg": {
-      "mode": "render",
-      "node": "133:12021",
-      "format": "jpg",
-      "scale": 2
-    },
-    "photo8b.jpg": {
-      "mode": "render",
-      "node": "133:12023",
-      "format": "jpg",
-      "scale": 2
-    },
-    "photo8c.jpg": {
-      "mode": "render",
-      "node": "133:12024",
-      "format": "jpg",
-      "scale": 2
-    },
     "photo13a.jpg": {
       "mode": "render",
       "node": "133:12108",
@@ -147,18 +129,6 @@
       "format": "jpg",
       "scale": 1.5
     },
-    "photo10a.jpg": {
-      "mode": "render",
-      "node": "363:2210",
-      "format": "jpg",
-      "scale": 1.5
-    },
-    "photo10b.jpg": {
-      "mode": "render",
-      "node": "343:8921",
-      "format": "jpg",
-      "scale": 2
-    },
     "photo18a.jpg": {
       "mode": "render",
       "node": "363:4544",
@@ -174,18 +144,6 @@
     "photo18c.jpg": {
       "mode": "render",
       "node": "363:4596",
-      "format": "jpg",
-      "scale": 1.5
-    },
-    "photo4a.jpg": {
-      "mode": "render",
-      "node": "370:8491",
-      "format": "jpg",
-      "scale": 1.5
-    },
-    "photo4b.jpg": {
-      "mode": "render",
-      "node": "370:8506",
       "format": "jpg",
       "scale": 1.5
     },
@@ -237,54 +195,6 @@
       "format": "jpg",
       "scale": 1
     },
-    "photo15b.jpg": {
-      "mode": "fill",
-      "node": "373:9226",
-      "format": "jpg",
-      "scale": 1
-    },
-    "photo15c.jpg": {
-      "mode": "fill",
-      "node": "373:9232",
-      "format": "jpg",
-      "scale": 1
-    },
-    "photo15d.jpg": {
-      "mode": "fill",
-      "node": "373:9238",
-      "format": "jpg",
-      "scale": 1
-    },
-    "photo15e.jpg": {
-      "mode": "fill",
-      "node": "373:9244",
-      "format": "jpg",
-      "scale": 1
-    },
-    "photo16a.jpg": {
-      "mode": "render",
-      "node": "I363:8233;34:44",
-      "format": "jpg",
-      "scale": 1.5
-    },
-    "photo16b.jpg": {
-      "mode": "render",
-      "node": "I363:8244;34:44",
-      "format": "jpg",
-      "scale": 1.5
-    },
-    "photo16c.jpg": {
-      "mode": "render",
-      "node": "I363:8255;34:44",
-      "format": "jpg",
-      "scale": 1.5
-    },
-    "photo16d.jpg": {
-      "mode": "render",
-      "node": "I363:8266;34:44",
-      "format": "jpg",
-      "scale": 1.5
-    },
     "photo18d.jpg": {
       "mode": "render",
       "node": "363:4595",
@@ -307,6 +217,192 @@
       "mode": "render",
       "node": "8:20",
       "format": "png",
+      "scale": 1
+    },
+    "photo2.jpg": {
+      "mode": "fill",
+      "node": "451:11759",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo4c.jpg": {
+      "mode": "fill",
+      "node": "451:12939",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo4d.jpg": {
+      "mode": "fill",
+      "node": "451:12941",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo8a-v4.jpg": {
+      "mode": "fill",
+      "node": "I451:13689;11:45",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo8b-v4.jpg": {
+      "mode": "fill",
+      "node": "I451:13691;11:45",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo8c-v4.jpg": {
+      "mode": "fill",
+      "node": "I451:13692;11:45",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo9a.jpg": {
+      "mode": "fill",
+      "node": "451:13768",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo9b.jpg": {
+      "mode": "fill",
+      "node": "451:13772",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo9c.jpg": {
+      "mode": "fill",
+      "node": "451:13776",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo9d.jpg": {
+      "mode": "fill",
+      "node": "451:13780",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo9e.jpg": {
+      "mode": "fill",
+      "node": "451:13784",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo9f.jpg": {
+      "mode": "fill",
+      "node": "451:13788",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo9g.jpg": {
+      "mode": "fill",
+      "node": "451:13792",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo10c.jpg": {
+      "mode": "fill",
+      "node": "451:13198",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo10d.jpg": {
+      "mode": "fill",
+      "node": "451:13199",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo10e.jpg": {
+      "mode": "fill",
+      "node": "451:13208",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo10f.jpg": {
+      "mode": "fill",
+      "node": "451:13209",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo14a.jpg": {
+      "mode": "fill",
+      "node": "461:14425",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo14b.jpg": {
+      "mode": "fill",
+      "node": "461:14428",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo14c.jpg": {
+      "mode": "fill",
+      "node": "461:14431",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo14d.jpg": {
+      "mode": "fill",
+      "node": "461:14435",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo14e.jpg": {
+      "mode": "fill",
+      "node": "461:14438",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo15b-v4.jpg": {
+      "mode": "fill",
+      "node": "451:11406",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo15c-v4.jpg": {
+      "mode": "fill",
+      "node": "451:11412",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo15d-v4.jpg": {
+      "mode": "fill",
+      "node": "451:11418",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo15e-v4.jpg": {
+      "mode": "fill",
+      "node": "451:11424",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo16e.jpg": {
+      "mode": "fill",
+      "node": "461:14248",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo16f-2.jpg": {
+      "mode": "fill",
+      "node": "461:14260",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo16g.jpg": {
+      "mode": "fill",
+      "node": "461:14272",
+      "format": "jpg",
+      "scale": 1
+    },
+    "photo16h-2.jpg": {
+      "mode": "fill",
+      "node": "461:14284",
+      "format": "jpg",
+      "scale": 1
+    },
+    "nen17.jpg": {
+      "mode": "render",
+      "node": "451:11327",
+      "format": "jpg",
       "scale": 1
     }
   }

@@ -60,7 +60,7 @@ Mỗi phần tử có hiệu ứng mang thuộc tính `data-a="…"`:
    export FIGMA_TOKEN="token-cua-ban"
    python3 cap-nhat-anh-tu-figma.py
    ```
-   Muốn tải lại chỉ vài ảnh thì ghi tên file sau lệnh, ví dụ `python3 cap-nhat-anh-tu-figma.py photo8a.jpg`.
+   Muốn tải lại chỉ vài ảnh thì ghi tên file sau lệnh, ví dụ `python3 cap-nhat-anh-tu-figma.py photo9a.jpg`.
 
 **Cách 2, thay trực tiếp:** chép ảnh mới vào `assets/` với **đúng tên cũ** (xem bảng trong `figma-assets.json`).
 Ảnh nền và ảnh chiến sĩ dùng định dạng `.avif` cho nhẹ. Nếu ảnh mới là JPG/PNG, chuyển sang AVIF bằng lệnh (thay tên file cho đúng):
@@ -68,10 +68,7 @@ Mỗi phần tử có hiệu ứng mang thuộc tính `data-a="…"`:
 sips -s format avif -s formatOptions 60 anh-moi.jpg --out assets/nenA.avif
 ```
 
-**Ảnh chân dung slide 2:** khung đang để trống. Chèn ảnh bằng cách thay khối có `portrait-photo` trong `index.html` bằng:
-```html
-<img class="el" src="assets/chan-dung.jpg" alt="" style="left:14px;top:14px;width:432px;height:572px;object-fit:cover;border-radius:216px 216px 0 0">
-```
+**Ảnh chân dung slide 2:** thay file `assets/photo2.jpg` (ảnh dọc, tỉ lệ khoảng 432×572).
 
 ## Thêm slide
 Chép nguyên một khối `<section class="slide" …> … </section>` có bố cục giống slide bạn cần, dán vào chỗ muốn chèn, rồi sửa chữ. Số trang và thanh tiến trình tự cập nhật. Thanh tiến trình đổi bằng `data-prog="I"` … `"V"`, hoặc `"mo-dau"` cho phần mở đầu.

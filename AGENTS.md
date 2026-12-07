@@ -13,8 +13,8 @@ Bản trình chiếu HTML 19 slide có hiệu ứng, dựng lại từ thiết k
 - **Link trình chiếu (GitHub Pages):** https://huymin220901.github.io/slide-tham-luan-2026/
 - **Repo:** https://github.com/huymin220901/slide-tham-luan-2026 (công khai, nhánh `main`; Pages build từ thư mục gốc `main`)
 - **Bản cũ trên claude.ai:** https://claude.ai/artifact/QMXAL9tR6aEB6eikmR6SoU. Bản này **không** tự đồng bộ với repo; nếu cần cập nhật thì phải đăng lại thủ công.
-- **Nguồn thiết kế:** Figma file key `19K1M6yfGbXw8zi2aVo7KR`, trang `Animation` (id `133:11905`), section **`363:2056` ("Ver 02")** từ v3. Section cũ `133:11906` ("Bản B · Nhiều hình ảnh") là nguồn của v1, v2.
-- **Phiên bản hiện tại:** **v3** (tag `v3` trên GitHub, 06/12/2026). Lịch sử xem mục 10.
+- **Nguồn thiết kế:** Figma file key `19K1M6yfGbXw8zi2aVo7KR`, trang `Animation` (id `133:11905`), section **`451:11320` ("Ver 3")** từ v4. Section `363:2056` ("Ver 02") là nguồn của v3; section cũ `133:11906` ("Bản B · Nhiều hình ảnh") là nguồn của v1, v2.
+- **Phiên bản hiện tại:** **v4** (tag `v4` trên GitHub, 08/12/2026). Bản trước: tag `v3`. Lịch sử xem mục 10.
 
 **Nguyên tắc đã thống nhất với người dùng ("kết hợp"):**
 - Toàn bộ **chữ là chữ thật trong HTML**, sửa trực tiếp trong `index.html`.
@@ -66,7 +66,7 @@ Không có build step, không dependency. Chỉ là file tĩnh. Font lấy từ 
 - **Bẫy đã gặp:** không gắn `data-a` và một class hiệu ứng liên tục (`float`, `kb`…) **trên cùng một phần tử**. Thuộc tính `animation` sẽ ghi đè nhau và phần tử ẩn mãi (opacity 0). Cách làm đúng là bọc: ngoài `data-a`, trong `float` (xem ảnh chiến sĩ slide 3).
 - **Bẫy đã gặp:** hiệu ứng `wipe` dùng `clip-path:inset(...)`. Nếu inset bằng 0 theo chiều dọc thì dấu chữ hoa nhô khỏi khung bị cắt (dòng "THAM LUẬN HỘI NGHỊ…" slide 1). Keyframe `aWipe` vì thế nới -40px trên/dưới/trái.
 - **Bẫy đã gặp:** `backdrop-filter` không hoạt động nếu nằm trong phần tử đang có animation (cha thành backdrop root). Vì vậy nhãn "KHÔNG PHẢI" ở slide 4 là phần tử riêng (`.chead`), không nằm trong thẻ.
-- **Hiệu ứng thẻ (card):** `deck.js` tự tìm các thẻ có `data-a` (`.pcard,.card,.cell,.np,.yes,.kcell,.step,.crit`), gắn class `.fx-card`, đổi `data-a` thành `card` (up/zoom/pop/fade) hoặc `cardL`/`cardR` (left/right) và chèn `<i class="sheen">`. Thẻ nổi lên nghiêng 3D, mờ chuyển rõ; ảnh trong thẻ thu từ 1.2× về đúng cỡ; huy hiệu số bật ra (+0.45s); tiêu đề (+0.6s) rồi nội dung (+0.78s) trượt lên; vệt sáng quét chéo (+0.9s). Mọi mốc tính theo `--d` của thẻ. Muốn bỏ hiệu ứng này cho một thẻ: thêm class `no-fx`. Keyframe chữ/huy hiệu chỉ khai báo `from` để giữ nguyên opacity gốc (ví dụ chữ gạch ngang slide 4 có opacity .6).
+- **Hiệu ứng thẻ (card):** `deck.js` tự tìm các thẻ có `data-a` (`.pcard,.card,.cell,.step,.crit,.tile,.tcard,.vcard`), gắn class `.fx-card`, đổi `data-a` thành `card` (up/zoom/pop/fade) hoặc `cardL`/`cardR` (left/right) và chèn `<i class="sheen">`. Thẻ nổi lên nghiêng 3D, mờ chuyển rõ; ảnh trong thẻ thu từ 1.2× về đúng cỡ; huy hiệu số bật ra (+0.45s); tiêu đề (+0.6s) rồi nội dung (+0.78s) trượt lên; vệt sáng quét chéo (+0.9s). Mọi mốc tính theo `--d` của thẻ. Muốn bỏ hiệu ứng này cho một thẻ: thêm class `no-fx`. Keyframe chữ/huy hiệu chỉ khai báo `from` để giữ nguyên opacity gốc (ví dụ chữ gạch ngang slide 4 có opacity .6).
 - Chuyển slide: crossfade. Slide cũ giữ class `.leaving` 850ms để nội dung không biến mất đột ngột.
 - Tôn trọng `prefers-reduced-motion`.
 
@@ -86,36 +86,37 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 - Gradient kim loại `--g1` (#fff3c4 → #f6d06a → #c99030 → #fbe6a2 → #b07a1e); gradient nhạt `--pale` (#fffbea → #f7dc93).
 - Chữ ánh kim: `.t-gold` / `.t-pale` (background-clip:text). **Bẫy đã gặp:** nền chỉ tô trong khung dòng chữ nên dấu chồng của chữ hoa tiếng Việt (Ố, Ắ, Ẳ, Ệ…) bị cắt mất. Đã sửa bằng `padding-block:.3em .12em` + `margin-block:-.3em -.12em` trên `.t-gold,.t-pale`. Phần tử nào đặt `margin-top` riêng phải trừ `.3em` (ví dụ `.ptitle .tt{margin-top:calc(12px - .3em)}`). Mọi chữ gradient tự viết thêm, như `.pill span`, cũng cần `padding-block` tương tự. Bóng chữ dùng `filter: drop-shadow` qua `.sh-lg` / `.sh-sm`, vì `text-shadow` không hợp với chữ gradient.
 - Component: `.ptitle` (tiêu đề trang), `.band` (băng vàng; `.band.mid` = căn giữa, dùng ở slide 6/8/9/10, slide 3 căn trái), `.cell` / `.cell.row` (ô lưới), `.card.cream` / `.card.glass` / `.card.dark` (thẻ), `.toc` (dòng mục lục), `.bul` (gạch đầu dòng sao), `.stars` (dải sao), `.node.gold` / `.node.dark` (nút sơ đồ tròn), `.pcard` (thẻ có ảnh trên đầu + huy hiệu số `.bd` + phần chữ `.pb`, dùng ở slide 6/10). Huy hiệu số của thẻ kem (`.card.cream .badge`) và thẻ ảnh (`.pcard .bd`) cùng kiểu: nền đỏ rượu, viền 3px ánh kim (`--g1h`, kỹ thuật padding-box/border-box), số ánh kim (`<span>` bên trong, background-clip:text), `.stars.sm` (dải sao nhỏ), `.halo`, `.dots`.
+- Component v4 (cuối `style.css`): `.ntag.neg/.pos` + `.nrow` + `.narrow` (slide 4), `.ph8` (khung ảnh slide 8, `--s` = điểm bắt đầu tối dần), `.tile` (ô ảnh slide 9), `.ph10` + `.tcard` (ảnh và thẻ chữ slide 10), `.cell.ci` + `.cimg` (ô có ảnh chìm slide 14; `.cimg.gray` = ảnh xám), `.vcard` (thẻ dọc nửa ảnh slide 16), `.wm` (số chìm lớn trong thẻ).
 
 ## 5. Bản đồ slide ↔ Figma
 
-| # | Nội dung | Frame Figma (section Ver 02) |
+| # | Nội dung | Frame Figma (section Ver 3) |
 |---|---|---|
-| 01 | Bìa | 363:2418 |
-| 02 | Người trình bày (khung chân dung đang trống) | 363:2382 |
-| 03 | Đặt vấn đề (ảnh khung viền vàng bên phải) | 363:2354 |
-| 04 | Thông điệp cốt lõi (2 cặp: "Không phải" → "Mà là" có ảnh) | 370:8476 |
-| 05 | Bố cục tham luận (mục lục I–V) | 363:2310 |
-| 06 | Ba yêu cầu mới (3 thẻ có ảnh trên đầu) | 363:2272 |
-| 07 | Câu nhấn (trích dẫn) | 363:2262 |
-| 08 | Năm hạn chế (+ 3 ảnh) | 363:2244 |
-| 09 | Bảy nhóm giải pháp (7 ô lưới, hiện lần lượt) | 363:2229 |
-| 10 | Giải pháp 01 & 02 (2 thẻ có ảnh trên đầu) | 363:2199 |
-| 11 | Giải pháp 03 & 04 (3 nút ảnh tròn + tâm "Hiệp đồng") | 363:8145 |
-| 12 | Giải pháp 05 (vòng cải tiến, 4 nút ảnh tròn + ô tiêu chí) | 373:8652 |
-| 13 | Giải pháp 06 (3 khung ảnh) | 363:2137 |
-| 14 | Giải pháp 07 (ảnh 2 chiến sĩ) | 363:2119 |
-| 15 | Nguyên tắc "Năm lấy" (bậc thang 5 ảnh) | 373:9211 |
-| 16 | Kiến nghị, đề xuất (4 ô ảnh phủ chữ) | 363:8226 |
-| 17 | Quyết tâm thực hiện (ảnh xe + nền đỏ mờ dần) | 363:2057 |
-| 18 | Những hình ảnh diễn tập (lưới 6 ảnh + bảng tiêu đề) | 363:4540 |
-| 19 | Lời cảm ơn (căn giữa) | 363:8033 |
+| 01 | Bìa | 451:11785 |
+| 02 | Người trình bày (ảnh chân dung `photo2.jpg`) | 451:11749 |
+| 03 | Đặt vấn đề (ảnh khung viền vàng bên phải) | 451:11721 |
+| 04 | Thông điệp cốt lõi (chia đôi màn: trái ảnh xám "Không phải", phải ảnh màu "Mà là") | 451:12935 |
+| 05 | Bố cục tham luận (mục lục I–V) | 451:11665 |
+| 06 | Ba yêu cầu mới (3 thẻ có ảnh trên đầu) | 451:11627 |
+| 07 | Câu nhấn (trích dẫn) | 451:11617 |
+| 08 | Năm hạn chế (+ 3 khung ảnh viền vàng) | 451:13677 |
+| 09 | Bảy nhóm giải pháp (7 ô ảnh, hiện lần lượt) | 451:13760 |
+| 10 | Giải pháp 01 & 02 (hàng so le: cặp ảnh + thẻ chữ) | 451:13189 |
+| 11 | Giải pháp 03 & 04 (3 nút ảnh tròn + tâm "Hiệp đồng") | 451:11510 |
+| 12 | Giải pháp 05 (vòng cải tiến, 4 nút ảnh tròn + ô tiêu chí) | 451:11462 |
+| 13 | Giải pháp 06 (3 khung ảnh) | 451:11449 |
+| 14 | Giải pháp 07 (ảnh 2 chiến sĩ, 5 ô phẩm chất có ảnh chìm) | 461:14417 |
+| 15 | Nguyên tắc "Năm lấy" (bậc thang 5 ảnh) | 451:11391 |
+| 16 | Kiến nghị, đề xuất (4 thẻ dọc nửa ảnh) | 461:14240 |
+| 17 | Quyết tâm thực hiện (ảnh xe + nền đỏ mờ dần) | 451:11321 |
+| 18 | Những hình ảnh diễn tập (lưới 6 ảnh + bảng tiêu đề) | 451:11829 |
+| 19 | Lời cảm ơn (căn giữa) | 451:11815 |
 
 Ảnh ↔ node: xem `figma-assets.json`.
 - `mode:"render"` xuất nguyên lớp qua `/v1/images`.
 - `mode:"fill"` lấy ảnh gốc của lớp (giữ nền trong suốt) qua `/v1/files/{key}/nodes` + `/v1/files/{key}/images`.
-- Các mục thêm ở v3 trỏ vào section Ver 02; mục cũ (photo3, photo6b, photo8*, photo10b, photo13a/c, photo17, nền…) vẫn trỏ section cũ vì ảnh không đổi.
-- Ảnh v3 được cắt sẵn đúng khung (vùng hiển thị theo `scaleMode` FILL = cover giữa, CROP = theo `imageTransform`), cỡ 1,5× khung, JPG chất lượng 74. Ảnh nút tròn (slide 11, 12) và bậc thang (slide 15) dùng mode `fill` nên tải lại sẽ là ảnh gốc chưa cắt; HTML dùng `object-fit:cover` nên vẫn hiển thị được, nhưng khung cắt có thể lệch so với Figma.
+- Các mục thêm ở v4 trỏ vào section Ver 3 (`451:11320`), mục v3 trỏ Ver 02; mục cũ (photo3, photo6b, photo8*, photo10b, photo13a/c, photo17, nền…) vẫn trỏ section cũ vì ảnh không đổi.
+- Ảnh v3, v4 được cắt sẵn đúng khung (vùng hiển thị theo `scaleMode` FILL = cover giữa, CROP = theo `imageTransform`), cỡ 1,5× khung, JPG chất lượng 74. Ảnh nút tròn (slide 11, 12) và bậc thang (slide 15) dùng mode `fill` nên tải lại sẽ là ảnh gốc chưa cắt; HTML dùng `object-fit:cover` nên vẫn hiển thị được, nhưng khung cắt có thể lệch so với Figma.
 
 ## 6. Bẫy khi lấy ảnh từ Figma (quan trọng)
 1. **Ảnh xuất bị phẳng nền trắng.** Ảnh xuất qua Figma MCP `download_assets` từ các lớp có image fill / mask thường bị trộn lên nền trắng (mất alpha). Áp dụng cho huy chương, khung ảnh, huy hiệu, thanh tiến trình, ảnh tách nền.
@@ -126,13 +127,13 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 2. **Lớp "Ảnh nền · Chìm" phải dùng ảnh gốc, không dùng ảnh render.** Lớp có opacity 16% (slide 1 là 22%), hòa trộn **Luminosity**, phía trên là lớp "Viền tối" (radial #a40505 0% → #7a0a0f 55%; slide 2, 7 kết thúc bằng #a40505). Ảnh render bị trộn lên nền trắng, mất tương phản, nên khi hòa trộn Luminosity ảnh gần như biến mất và nền ngả xám (lỗi đã gặp). Trong HTML: `.bg.chim` (ảnh gốc `chim_<hash>.jpg` (không dùng AVIF: `sips` làm 6/7 ảnh trong suốt hoàn toàn, kể cả từ JPG), `mix-blend-mode:luminosity`, `opacity:.16`) + `.bg.vig` (slide 2, 7: `.bg.vig.hi`).
    - Nền gốc theo biến thể component "Nền": `nenA` = 8:16 (trống đồng giữa), `nenB` = 8:24 (chương mục, có hào quang), `nenC` = 8:20 (trống đồng phải: slide 3, 5, 8, 10, 12).
    - Thay ảnh cùng tên thì trình duyệt có thể giữ bản cũ trong cache; nên đổi tên file khi thay ảnh.
-3. **Slide 17:** "Mask group" xuất ra bị mất mask. Nền đỏ dựng lại bằng `nenB.avif` + `mask-image: linear-gradient(90deg,#000 44%,transparent 64%)`.
+3. **Slide 17:** "Mask group" xuất ra bị mất mask. Nền dựng lại theo thứ tự: nền khung `#a40505` → ảnh xe → chuyển màu `#990d0a` (100% → 50% ở 60% → 0) → `nen17.jpg` + `mask-image: linear-gradient(90deg,#000,transparent)` (mặt nạ Figma mờ dần đều cả chiều ngang). `nen17.jpg` là bản render riêng của lớp "Nền" trên slide này (node `451:11327`): lớp này có chỉnh override nên đỏ tươi hơn `nenB` gốc.
 4. **AVIF qua `sips`:** ảnh PNG có alpha kích thước lớn có thể bị nén thành ảnh **trong suốt hoàn toàn**. Đã gặp với `soldier14`. Phải thu về ≤1400px (`sips -Z 1400`) trước khi chuyển. Sau khi chuyển, kiểm tra bằng canvas (đếm pixel alpha > 0).
 5. Vị trí ảnh xuất: dùng `absoluteRenderBounds` (gồm cả hiệu ứng/bóng) chứ không dùng khung node.
 
 ## 7. Triển khai
 - Đẩy lên `main` thì GitHub Pages tự build sau khoảng 1–2 phút.
-- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=13, deck v=5) để trình duyệt không trộn bản cũ với bản mới.
+- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=14, deck v=6) để trình duyệt không trộn bản cũ với bản mới.
 - Ảnh xem trước link: thẻ `og:*` / `twitter:*` trong `<head>` trỏ tới `thumbnail.jpg` bằng URL tuyệt đối của Pages. Đổi tên miền thì sửa các thẻ này.
 - Commit message tiếng Việt, mô tả ngắn thay đổi.
 
@@ -145,7 +146,6 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 
 ## 9. Việc còn mở / ghi chú
 - Comment trong Figma ("Update lại phần này"…) là yêu cầu cập nhật từ người dùng. Các comment trên section cũ (slide 9, 11, 16, trang kết, thêm slide hình ảnh) đã được giải quyết ở v3 qua thiết kế Ver 02. Đọc bằng `get_comments` (chưa resolve); vị trí comment cho biết slide nào.
-- Slide 2: khung chân dung đang để trống. Cách chèn ảnh có trong README (thay khối `.portrait-photo`).
 - Chữ không đồng bộ từ Figma: sửa chữ trong Figma thì phải sửa tay trong `index.html`.
 - `cap-nhat-anh-tu-figma.py` chưa chạy thử với token thật.
 - Chưa thử trên máy chiếu và điện thoại thật; mới thử trên trình duyệt desktop và khung giả lập điện thoại.
@@ -153,6 +153,22 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 ## 10. Lịch sử phiên bản
 
 Mỗi phiên bản lớn được gắn tag git. Muốn xem hoặc khôi phục bản cũ: `git checkout v1` (xem), `git checkout main` (quay lại).
+
+### v4 (08/12/2026, tag `v4`)
+Dựng lại theo section Figma "Ver 3" (`451:11320`), vẫn 19 slide, giữ hiệu ứng thẻ:
+- **Slide 1:** ngày "Hà Nội, ngày 08 tháng 12 năm 2026".
+- **Slide 2:** có ảnh chân dung (`photo2.jpg`) trong khung vòm.
+- **Slide 4:** chia đôi màn. Trái: ảnh xám (`photo4c.jpg`, CSS `grayscale`) phủ đỏ sẫm, nhãn "KHÔNG PHẢI" + 2 dòng mờ. Phải: ảnh màu (`photo4d.jpg`) phủ đỏ, nhãn vàng "MÀ LÀ" + 2 dòng. Giữa: đường chia vàng và nút mũi tên.
+- **Slide 8:** 3 khung ảnh mới (`photo8a/b/c-v4.jpg`), viền vàng 3px, tối dần ở đáy; cột ảnh rộng 550px.
+- **Slide 9:** 7 ô thành ô ảnh (`.tile`, `photo9a–g.jpg`) có số ánh kim và chữ ở đáy; băng vàng `top:800`.
+- **Slide 10:** hàng so le. Hàng trên: 2 ảnh + thẻ chữ 01; hàng dưới: thẻ chữ 02 + 2 ảnh (`photo10c–f.jpg`); số chìm lớn trong thẻ; băng vàng `top:886`.
+- **Slide 11:** ngắt dòng trước "gắn trách nhiệm người chỉ huy…".
+- **Slide 14:** 5 ô phẩm chất có ảnh chìm phía sau (`photo14a–e.jpg`, ảnh 03 chuyển xám).
+- **Slide 15:** đổi ảnh bậc 02–05 (`photo15b–e-v4.jpg`).
+- **Slide 16:** 4 thẻ dọc kem: ảnh nửa trên (`photo16e.jpg`, `photo16f-2.jpg`, `photo16g.jpg`, `photo16h-2.jpg`), huy hiệu số, nhãn "KIẾN NGHỊ 0x", tiêu đề, nội dung, số chìm.
+- **Slide 17:** nền theo màu mới trong Figma: đỏ tươi hơn, ảnh nền riêng `nen17.jpg`, lớp chuyển màu `#990d0a`, mặt nạ mờ dần đều.
+- Font: thêm Be Vietnam Pro nghiêng 700 (chữ "Đúng – Trúng – Sát thực tế").
+- Xóa ảnh và CSS không còn dùng (`photo4a/b`, `photo8a–c`, `photo10a/b`, `photo15b–e`, `photo16a–d`; `.np`, `.yes`, `.kcell`).
 
 ### v3 (06/12/2026, tag `v3`)
 - **Hiệu ứng thẻ (card)** trên mọi slide: thẻ nổi 3D, ảnh thu về, huy hiệu bật, chữ hiện lần lượt, vệt sáng quét qua (xem mục 3).

@@ -206,25 +206,6 @@ body.static .slide{transition:none}
 
 .toc .n i{font-style:normal}
 
-/* ---------- v3 · Slide 4: cặp "Không phải" → "Mà là" ---------- */
-.np{width:520px;height:340px;border-radius:16px;background:rgba(0,0,0,.12);border:1.5px solid rgba(255,248,230,.3)}
-.np .tag{position:absolute;left:31px;top:31px;height:53px;display:flex;align-items:center;gap:12px;padding:0 26px 0 23px;border-radius:30px;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,248,230,.45);color:#f3c653}
-.np .tag svg{width:26px;height:26px}
-.np .tag span{font:800 20px/1 Montserrat;letter-spacing:.1em;color:var(--cream)}
-.np .s{position:absolute;left:35px;bottom:43px;width:450px;font:500 32px/1.28 "Be Vietnam Pro";opacity:.6;text-decoration:line-through;text-decoration-thickness:2px}
-.nparr{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;color:#f3c653;border:3px solid transparent;background:linear-gradient(var(--wine),var(--wine)) padding-box,var(--g1h) border-box}
-.nparr svg{width:42px;height:42px}
-.yes{width:1036px;height:340px;border-radius:16px;overflow:hidden;display:flex;border:3px solid transparent;
-  background:linear-gradient(var(--cream),var(--cream)) padding-box,linear-gradient(180deg,#fbe39a,#f3c653) border-box;
-  box-shadow:0 0 30px rgba(243,198,83,.35),0 14px 30px rgba(38,0,0,.4)}
-.yes>img{flex:none;width:397px;height:100%;object-fit:cover;border-right:4px solid #f3c653}
-.yes .tx{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:20px;padding:0 40px 18px 44px}
-.yes .tag{height:50px;display:flex;align-items:center;gap:12px;padding:0 26px 0 22px;border-radius:30px;background:linear-gradient(180deg,#fbe39a,#f3c653);color:var(--wine)}
-.yes .tag svg{width:26px;height:26px}
-.yes .tag span{font:800 20px/1 Montserrat;letter-spacing:.1em}
-.yes .s{font:600 36px/1.28 "Be Vietnam Pro";color:#a40505}
-.yes .s b{font-weight:700;font-style:italic;font-size:34px;text-transform:uppercase}
-
 /* ---------- v3 · Nút ảnh tròn (slide 11, 12) ---------- */
 .pnode .ring{position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(243,198,83,.7)}
 .pnode.solid .ring{background:var(--wine);border-color:#f3c653}
@@ -253,19 +234,6 @@ body.static .slide{transition:none}
 .step .h{font:800 30px/1.1 Montserrat}
 .step .p{margin-top:10px;font:500 22px/1.35 "Be Vietnam Pro"}
 
-/* ---------- v3 · Slide 16: ô ảnh phủ chữ ---------- */
-.kcell{width:840px;height:340px;overflow:hidden;background:#3d0305}
-.kcell>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.kcell::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(51,0,0,.78)),linear-gradient(90deg,rgba(61,3,5,.96),rgba(122,10,15,.82) 50%,rgba(122,10,15,.15) 85%,rgba(122,10,15,0))}
-.kcell::after{content:"";position:absolute;inset:0;z-index:1;border:3px solid #f3c653;outline:1px solid rgba(255,248,230,.45);outline-offset:-11px}
-.kcell .tx{position:absolute;left:40px;top:0;bottom:0;width:500px;z-index:2;display:flex;flex-direction:column;justify-content:center}
-.kcell .nb{display:flex;align-items:center;gap:12px}
-.kcell .nb b{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#fbe39a,#f3c653);color:var(--wine);font:800 22px/1 Montserrat}
-.kcell .nb i{width:60px;height:2px;background:linear-gradient(90deg,#fbe39a,#f3c653)}
-.kcell .nb span{font:700 15px/1.2 Montserrat;letter-spacing:.18em;color:#f3c653}
-.kcell .h{margin-top:14px;font:600 30px/1.22 "Be Vietnam Pro"}
-.kcell .p{margin-top:14px;width:480px;font:400 19px/1.4 "Be Vietnam Pro";opacity:.9}
-
 /* =========================================================
    HIỆU ỨNG THẺ (CARD) — deck.js tự gắn class .fx-card và đổi data-a thành card / cardL / cardR
    1) Thẻ nổi lên có chiều sâu (nghiêng 3D + mờ → rõ)
@@ -284,7 +252,7 @@ body.static .slide{transition:none}
 .slide.active .fx-card img{animation:fxImg 1.8s cubic-bezier(.2,.75,.25,1) both;animation-delay:calc(var(--d,0s) + .05s)}
 @keyframes fxImg{from{transform:scale(1.2);filter:brightness(1.35) saturate(.7)}to{transform:none;filter:none}}
 
-.slide.active .fx-card :is(.bd,.badge,.no,.nb b,.tag,.n,.crit b){animation:fxPop .75s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--d,0s) + .45s)}
+.slide.active .fx-card :is(.bd,.badge,.no,.n,.crit b){animation:fxPop .75s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--d,0s) + .45s)}
 @keyframes fxPop{from{opacity:0;transform:scale(.3) rotate(-12deg)}}
 .slide.active .fx-card :is(.h,.s,.t,.crit span,.nb span,.nb i){animation:fxText .7s cubic-bezier(.2,.75,.25,1) both;animation-delay:calc(var(--d,0s) + .6s)}
 .slide.active .fx-card .p{animation:fxText .7s cubic-bezier(.2,.75,.25,1) both;animation-delay:calc(var(--d,0s) + .78s)}
@@ -298,3 +266,72 @@ body.static .slide{transition:none}
 
 body.static .fx-card *,body.static .fx-card>.sheen::before{animation:none!important}
 @media (prefers-reduced-motion:reduce){.slide.active .fx-card *,.slide.active .fx-card>.sheen::before{animation-duration:.01s!important}}
+
+/* =========================================================
+   v4 — các thành phần mới (section Figma "Ver 3", 451:11320)
+   ========================================================= */
+/* ---------- Slide 4: chia đôi màn "Không phải" / "Mà là" ---------- */
+.ntag{height:53px;display:flex;align-items:center;gap:12px;padding:0 26px 0 22px;border-radius:30px;font:800 20px/1 Montserrat;letter-spacing:.08em;white-space:nowrap}
+.ntag svg{width:26px;height:26px;flex:none}
+.ntag.neg{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,248,230,.5);color:#f3c653}
+.ntag.neg span{color:var(--cream)}
+.ntag.pos{height:50px;background:linear-gradient(180deg,#fbe39a,#f3c653);color:var(--wine)}
+.nrow{width:719px;display:flex;gap:20px;align-items:flex-start}
+.nrow b{flex:none;font:800 30px/1.23 Montserrat}
+.nrow.neg b{color:rgba(255,248,230,.45)}
+.nrow.neg span{font:500 36px/1.3 "Be Vietnam Pro";color:rgba(255,248,230,.62)}
+.nrow.pos .tx{width:660px;font:600 38px/1.25 "Be Vietnam Pro"}
+.nrow.pos .em{margin-top:6px;font:italic 700 40px/1.2 "Be Vietnam Pro"}
+.narrow{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;color:#f3c653;border:2.5px solid transparent;
+  background:linear-gradient(var(--wine),var(--wine)) padding-box,var(--g1h) border-box;box-shadow:0 14px 28px rgba(31,0,0,.5),0 0 24px rgba(243,198,83,.5)}
+.narrow svg{width:46px;height:46px}
+
+/* ---------- Slide 8: khung ảnh viền vàng, tối dần ở đáy ---------- */
+.ph8{border-radius:12px;overflow:hidden;background:var(--wine);border:3px solid #f3c653;box-shadow:var(--glow)}
+.ph8>img{display:block;width:100%;height:100%;object-fit:cover}
+.ph8::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) var(--s,50%),rgba(51,0,0,.78))}
+
+/* ---------- Slide 9: ô ảnh có số + chữ ---------- */
+.tile{width:410px;height:255px;border-radius:12px;border:2.5px solid transparent;
+  background:linear-gradient(#3d0305,#3d0305) padding-box,linear-gradient(180deg,#fbe39a,#f3c653) border-box;box-shadow:0 14px 28px rgba(31,0,0,.5)}
+.tile>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(61,3,5,.1),rgba(61,3,5,.3) 40%,rgba(61,3,5,.95))}
+.tile .n{position:absolute;left:19.5px;top:180.5px;z-index:2;font:800 46px/1.22 Montserrat}
+.tile .t{position:absolute;left:89.5px;top:172.5px;width:300px;z-index:2;font:600 23px/1.28 "Be Vietnam Pro";color:var(--cream)}
+
+/* ---------- Slide 10: cặp ảnh + thẻ chữ so le ---------- */
+.ph10{border-radius:12px;overflow:hidden;border:3px solid transparent;
+  background:linear-gradient(#3d0305,#3d0305) padding-box,linear-gradient(180deg,#fbe39a,#f3c653) border-box;box-shadow:0 14px 28px rgba(31,0,0,.5)}
+.ph10>img{display:block;width:100%;height:100%;object-fit:cover}
+.tcard{width:1056px;height:310px;border-radius:14px;border:2px solid transparent;
+  background:linear-gradient(var(--cream),var(--cream)) padding-box,linear-gradient(180deg,#fbe39a,#f3c653) border-box;box-shadow:0 14px 28px rgba(31,0,0,.5)}
+.tcard .bar{position:absolute;top:0;bottom:0;width:6px;background:linear-gradient(180deg,#fbe39a,#f3c653)}
+.wm{position:absolute;font:800 220px/1.22 Montserrat;color:rgba(164,5,5,.07);pointer-events:none}
+.tcard .wm{top:-42px}
+:is(.tcard,.vcard) .bd{position:absolute;border-radius:50%;display:grid;place-items:center;border:3px solid transparent;
+  background:linear-gradient(var(--wine),var(--wine)) padding-box,linear-gradient(180deg,#fbe39a,#f3c653) border-box}
+.tcard .bd{left:38px;top:34px;width:70px;height:70px;font:800 27px/1 Montserrat}
+.tcard .h{position:absolute;left:132px;top:49px;width:886px;font:700 32px/1.25 "Be Vietnam Pro";color:#a40505;white-space:nowrap}
+.tcard .p{position:absolute;left:38px;top:126px;width:976px;font:400 23px/1.45 "Be Vietnam Pro";color:#292626}
+
+/* ---------- Slide 14: ô phẩm chất có ảnh chìm ---------- */
+.cell.ci::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(61,3,5,.85),rgba(61,3,5,.5) 60%,rgba(61,3,5,.2))}
+.cell.ci>.cimg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.cell.ci>.cimg.gray{filter:grayscale(1)}
+.cell.ci>.cimg img{display:block;width:100%;height:100%;object-fit:cover;opacity:.38}
+.cell.ci>:not(.cimg):not(.sheen){position:relative;z-index:2}
+
+/* ---------- Slide 16: thẻ dọc nửa ảnh ---------- */
+.vcard{width:413px;height:730px;border-radius:16px;border:2.5px solid transparent;
+  background:linear-gradient(var(--cream),var(--cream)) padding-box,linear-gradient(180deg,#fbe39a,#f3c653) border-box;box-shadow:0 14px 28px rgba(31,0,0,.5)}
+.vcard .ph{position:absolute;left:0;top:0;right:0;height:327.5px;overflow:hidden}
+.vcard .ph img{display:block;width:100%;height:100%;object-fit:cover}
+.vcard .ln{position:absolute;left:0;right:0;top:327.5px;height:5px;background:linear-gradient(180deg,#fbe39a,#f3c653)}
+.vcard .wm{right:11.5px;top:564.5px;font-size:150px}
+.vcard .bd{left:25.5px;top:295.5px;width:64px;height:64px;border-width:2.5px;font:800 24px/1 Montserrat}
+.vcard .tx{position:absolute;left:25.5px;top:379.5px;width:357px}
+.vcard .nb{display:flex;align-items:center;gap:12px;height:18px}
+.vcard .nb i{width:40px;height:2px;background:linear-gradient(90deg,#fbe39a,#f3c653)}
+.vcard .nb span{font:700 15px/1.2 Montserrat;letter-spacing:.16em;color:var(--wine)}
+.vcard .h{margin-top:12px;font:700 26px/1.22 "Be Vietnam Pro";color:#a40505}
+.vcard .p{margin-top:12px;font:400 19px/1.45 "Be Vietnam Pro";color:#292626}
