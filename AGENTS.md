@@ -30,6 +30,7 @@ deck.js                    Điều khiển: dựng logo/chân trang/thanh tiến
 assets/                    Ảnh (AVIF cho nền/ảnh chìm/ảnh tách nền; JPG cho ảnh chụp; PNG cho huy hiệu, sao)
 figma-assets.json          Bảng ghép tên file ảnh ↔ node Figma (mode render|fill, format, scale)
 cap-nhat-anh-tu-figma.py   Tải lại ảnh từ Figma REST API (cần FIGMA_TOKEN), tự chuyển sang AVIF bằng `sips` (macOS)
+xuat-file-offline.py       Xuất 1 file HTML chạy không cần mạng (nhúng CSS, JS, ảnh, font) → ban-offline/ (bị .gitignore)
 thumbnail.jpg              Ảnh xem trước link (og:image), chụp slide 1, 1200×675
 README.md                  Hướng dẫn cho người dùng (tiếng Việt)
 work/                      Thư mục nháp cũ, bị .gitignore, không dùng
@@ -136,6 +137,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 - **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=14, deck v=6) để trình duyệt không trộn bản cũ với bản mới.
 - Ảnh xem trước link: thẻ `og:*` / `twitter:*` trong `<head>` trỏ tới `thumbnail.jpg` bằng URL tuyệt đối của Pages. Đổi tên miền thì sửa các thẻ này.
 - Commit message tiếng Việt, mô tả ngắn thay đổi.
+- **Bản offline:** sau mỗi lần sửa, chạy `python3 xuat-file-offline.py` (cần mạng để tải font) để tạo lại `ban-offline/Slide-tham-luan-2026.html` (~12 MB). Ảnh nền `url(...)` được gom thành biến CSS `--aN` để mỗi ảnh chỉ nhúng một lần.
 
 ## 8. Cách kiểm tra sau khi sửa
 1. Chạy server tĩnh: `python3 -m http.server 8766`, mở `http://127.0.0.1:8766/`.

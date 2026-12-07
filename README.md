@@ -14,6 +14,11 @@ Mở `index.html` bằng Chrome, Edge hoặc Safari. Máy cần có mạng để
 Bút trình chiếu (presenter) dùng được luôn vì nó gửi phím PageUp/PageDown.
 Mở link hoặc tải lại trang luôn bắt đầu từ slide 1. Muốn nhảy nhanh tới slide cuối, bấm End.
 
+### Trình chiếu không có mạng
+Dùng file `ban-offline/Slide-tham-luan-2026.html`: một file duy nhất đã chứa sẵn ảnh, font và hiệu ứng.
+Chép file này vào USB hoặc máy chiếu rồi mở bằng Chrome hoặc Edge, không cần mạng.
+Sau khi sửa slide, tạo lại file này bằng lệnh `python3 xuat-file-offline.py` (lúc tạo cần có mạng để tải font).
+
 ## Các file
 
 ```
