@@ -11,6 +11,7 @@ Mở `index.html` bằng Chrome, Edge hoặc Safari. Máy cần có mạng để
 | R | Chạy lại hiệu ứng của slide đang mở |
 | Home · End | Về slide đầu · tới slide cuối |
 
+Nút **toàn màn hình** ở góc phải trên: chạm hoặc di chuột để hiện, tự ẩn sau 3 giây. iPhone không hỗ trợ toàn màn hình nên không có nút này (xoay ngang máy để xem).
 Bút trình chiếu (presenter) dùng được luôn vì nó gửi phím PageUp/PageDown.
 Mở link hoặc tải lại trang luôn bắt đầu từ slide 1. Muốn nhảy nhanh tới slide cuối, bấm End.
 

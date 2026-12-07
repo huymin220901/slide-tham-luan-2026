@@ -97,12 +97,51 @@ function go(n, force) {
   hud.textContent = `${n + 1} / ${slides.length}`;
   bar.style.width = ((n + 1) / slides.length * 100) + '%';
 }
+/* --- Toàn màn hình: nút góc phải trên, tự ẩn sau 3 giây không chạm/di chuột (phím F vẫn dùng được) --- */
+const DE = document.documentElement;
+const fsEl = () => document.fullscreenElement || document.webkitFullscreenElement;
+const fsOK = !!(DE.requestFullscreen || DE.webkitRequestFullscreen);
+function toggleFS() {
+  let p;
+  if (fsEl()) p = (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+  else p = (DE.requestFullscreen || DE.webkitRequestFullscreen).call(DE);
+  if (p && p.catch) p.catch(() => {});
+}
+const FS_IN = '<svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>';
+const FS_OUT = '<svg viewBox="0 0 24 24"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg>';
+const fsBtn = document.createElement('button');
+fsBtn.id = 'fsbtn'; fsBtn.type = 'button';
+let uiT;
+function showUI() {
+  document.body.classList.add('ui-on');
+  clearTimeout(uiT); uiT = setTimeout(() => document.body.classList.remove('ui-on'), 3000);
+}
+function syncFS() {
+  const on = !!fsEl();
+  fsBtn.innerHTML = on ? FS_OUT : FS_IN;
+  fsBtn.title = on ? 'Thoát toàn màn hình (F)' : 'Xem toàn màn hình (F)'; fsBtn.setAttribute('aria-label', fsBtn.title);
+  document.body.classList.toggle('is-fs', on);
+}
+if (fsOK) {
+  document.body.appendChild(fsBtn); syncFS();
+  fsBtn.addEventListener('click', e => {
+    e.stopPropagation();                                            /* không chuyển slide khi bấm nút */
+    if (document.body.classList.contains('ui-on')) toggleFS();      /* nút đang ẩn: lần chạm đầu chỉ hiện nút */
+    showUI();
+  });
+  fsBtn.addEventListener('touchend', e => e.stopPropagation());
+  document.addEventListener('fullscreenchange', syncFS);
+  document.addEventListener('webkitfullscreenchange', syncFS);
+  ['mousemove', 'touchstart', 'pointerdown'].forEach(ev => addEventListener(ev, showUI, {passive: true}));
+  showUI();
+}
+
 addEventListener('keydown', e => {
   if (['ArrowRight', 'PageDown', ' ', 'Enter', 'ArrowDown'].includes(e.key)) { e.preventDefault(); go(cur + 1); }
   else if (['ArrowLeft', 'PageUp', 'Backspace', 'ArrowUp'].includes(e.key)) { e.preventDefault(); go(cur - 1); }
   else if (e.key === 'Home') go(0);
   else if (e.key === 'End') go(slides.length - 1);
-  else if (e.key === 'f' || e.key === 'F') { const p = document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); if (p && p.catch) p.catch(() => {}); }
+  else if (e.key === 'f' || e.key === 'F') toggleFS();
   else if (e.key === 'r' || e.key === 'R') go(cur, true);
 });
 addEventListener('click', e => { (e.clientX > innerWidth * 0.3) ? go(cur + 1) : go(cur - 1); });

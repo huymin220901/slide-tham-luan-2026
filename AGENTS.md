@@ -74,6 +74,7 @@ Không có build step, không dependency. Chỉ là file tĩnh. Font lấy từ 
 ### Điều khiển (`deck.js`)
 - Phím →/Space/PageDown/Enter/↓: sau · ←/PageUp/Backspace/↑: trước · Home/End · F: toàn màn hình · R: chạy lại hiệu ứng.
 - Click: 70% bên phải = sau, 30% bên trái = trước. Vuốt trên điện thoại.
+- **Nút toàn màn hình** (`#fsbtn`, góc phải trên, do `deck.js` tự chèn): hiện khi chạm/di chuột/bấm, tự ẩn sau 3 giây (class `ui-on` trên body). Khi nút đang ẩn, lần chạm đầu lên nút chỉ làm nút hiện ra; bấm nút không chuyển slide. Trình duyệt không hỗ trợ Fullscreen API (iPhone Safari) thì không hiện nút. Đang toàn màn hình mà không thao tác thì ẩn luôn con trỏ chuột.
 - **Luôn bắt đầu từ slide 1** sau khi tải; hash trên URL bị xóa và không ghi số slide vào URL (người dùng yêu cầu).
 - Hàm toàn cục `go(n, force)` (n tính từ 0) dùng được trong console để nhảy slide.
 - **Tải trước:** `preload()` gom mọi `src` và `url(...)` trong stage, gọi `Image.decode()` cho từng ảnh và chờ `document.fonts.ready`, tối đa 15 giây, rồi ẩn `#loader` và gọi `go(0)`.
@@ -134,7 +135,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 
 ## 7. Triển khai
 - Đẩy lên `main` thì GitHub Pages tự build sau khoảng 1–2 phút.
-- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=14, deck v=6) để trình duyệt không trộn bản cũ với bản mới.
+- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=15, deck v=7) để trình duyệt không trộn bản cũ với bản mới.
 - Ảnh xem trước link: thẻ `og:*` / `twitter:*` trong `<head>` trỏ tới `thumbnail.jpg` bằng URL tuyệt đối của Pages. Đổi tên miền thì sửa các thẻ này.
 - Commit message tiếng Việt, mô tả ngắn thay đổi.
 - **Bản offline:** sau mỗi lần sửa, chạy `python3 xuat-file-offline.py` (cần mạng để tải font) để tạo lại `ban-offline/Slide-tham-luan-2026.html` (~12 MB). Ảnh nền `url(...)` được gom thành biến CSS `--aN` để mỗi ảnh chỉ nhúng một lần.
