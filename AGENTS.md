@@ -109,7 +109,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 | 15 | Nguyên tắc "Năm lấy" (bậc thang 5 ảnh) | 451:11391 |
 | 16 | Kiến nghị, đề xuất (4 thẻ dọc nửa ảnh) | 461:14240 |
 | 17 | Quyết tâm thực hiện (ảnh xe + nền đỏ mờ dần) | 451:11321 |
-| 18 | Những hình ảnh diễn tập (lưới 6 ảnh + bảng tiêu đề) | 451:11829 |
+| 18 | Những hình ảnh diễn tập (lưới 4×2 ảnh + bảng tiêu đề) | 451:11829 |
 | 19 | Lời cảm ơn (căn giữa) | 451:11815 |
 
 Ảnh ↔ node: xem `figma-assets.json`.
@@ -167,6 +167,7 @@ Dựng lại theo section Figma "Ver 3" (`451:11320`), vẫn 19 slide, giữ hi�
 - **Slide 15:** đổi ảnh bậc 02–05 (`photo15b–e-v4.jpg`).
 - **Slide 16:** 4 thẻ dọc kem: ảnh nửa trên (`photo16e.jpg`, `photo16f-2.jpg`, `photo16g.jpg`, `photo16h-2.jpg`), huy hiệu số, nhãn "KIẾN NGHỊ 0x", tiêu đề, nội dung, số chìm.
 - **Slide 17:** nền theo màu mới trong Figma: đỏ tươi hơn, ảnh nền riêng `nen17.jpg`, lớp chuyển màu `#990d0a`, mặt nạ mờ dần đều.
+- **Slide 18:** lưới ảnh thành 4 cột × 2 hàng (`photo18a–h-v4.jpg`, ô 475,5×537, khe vàng 6px); xóa `photo18a–f.jpg` cũ.
 - Font: thêm Be Vietnam Pro nghiêng 700 (chữ "Đúng – Trúng – Sát thực tế").
 - Xóa ảnh và CSS không còn dùng (`photo4a/b`, `photo8a–c`, `photo10a/b`, `photo15b–e`, `photo16a–d`; `.np`, `.yes`, `.kcell`).
 

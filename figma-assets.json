@@ -129,24 +129,6 @@
       "format": "jpg",
       "scale": 1.5
     },
-    "photo18a.jpg": {
-      "mode": "render",
-      "node": "363:4544",
-      "format": "jpg",
-      "scale": 1.5
-    },
-    "photo18b.jpg": {
-      "mode": "render",
-      "node": "363:4545",
-      "format": "jpg",
-      "scale": 1.5
-    },
-    "photo18c.jpg": {
-      "mode": "render",
-      "node": "363:4596",
-      "format": "jpg",
-      "scale": 1.5
-    },
     "photo11a.jpg": {
       "mode": "fill",
       "node": "363:8163",
@@ -194,24 +176,6 @@
       "node": "373:9220",
       "format": "jpg",
       "scale": 1
-    },
-    "photo18d.jpg": {
-      "mode": "render",
-      "node": "363:4595",
-      "format": "jpg",
-      "scale": 1.5
-    },
-    "photo18e.jpg": {
-      "mode": "render",
-      "node": "363:4546",
-      "format": "jpg",
-      "scale": 1.5
-    },
-    "photo18f.jpg": {
-      "mode": "render",
-      "node": "363:4547",
-      "format": "jpg",
-      "scale": 1.5
     },
     "nenC.avif": {
       "mode": "render",
@@ -404,6 +368,54 @@
       "node": "451:11327",
       "format": "jpg",
       "scale": 1
+    },
+    "photo18a-v4.jpg": {
+      "mode": "render",
+      "node": "451:11834",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo18b-v4.jpg": {
+      "mode": "render",
+      "node": "451:11835",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo18c-v4.jpg": {
+      "mode": "render",
+      "node": "451:11837",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo18d-v4.jpg": {
+      "mode": "render",
+      "node": "451:11838",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo18e-v4.jpg": {
+      "mode": "render",
+      "node": "451:11840",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo18f-v4.jpg": {
+      "mode": "render",
+      "node": "451:11841",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo18g-v4.jpg": {
+      "mode": "render",
+      "node": "451:11843",
+      "format": "jpg",
+      "scale": 1.5
+    },
+    "photo18h-v4.jpg": {
+      "mode": "render",
+      "node": "451:11844",
+      "format": "jpg",
+      "scale": 1.5
     }
   }
 }
