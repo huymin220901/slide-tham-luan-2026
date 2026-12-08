@@ -6,14 +6,17 @@ Gộp vào file: style.css, deck.js, mọi ảnh trong assets/ (dạng data URI)
 (Be Vietnam Pro, Montserrat, Playfair Display, Tinos; chỉ bộ chữ latin + tiếng Việt).
 
 Cách chạy (cần mạng để tải font, chỉ lúc xuất):
-    python3 xuat-file-offline.py
-Kết quả: ban-offline/Slide-tham-luan-2026.html  (chép file này vào USB/máy chiếu, mở bằng Chrome/Edge)
+    python3 xuat-file-offline.py                 # bản đầy đủ (index.html)
+    python3 xuat-file-offline.py rut-gon.html    # bản rút gọn (tạo bằng tao-ban-rut-gon.py)
+Kết quả: ban-offline/Slide-tham-luan-2026.html, ban-offline/Slide-tham-luan-2026-rut-gon.html
+(chép file vào USB/máy chiếu, mở bằng Chrome/Edge)
 """
 import base64, os, re, sys, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(HERE, 'ban-offline')
-OUT = os.path.join(OUT_DIR, 'Slide-tham-luan-2026.html')
+SRC = sys.argv[1] if len(sys.argv) > 1 else 'index.html'
+OUT = os.path.join(OUT_DIR, 'Slide-tham-luan-2026' + ('' if SRC == 'index.html' else '-' + os.path.splitext(os.path.basename(SRC))[0]) + '.html')
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'
 MIME = {'.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.avif': 'image/avif',
         '.webp': 'image/webp', '.svg': 'image/svg+xml', '.gif': 'image/gif'}
@@ -34,7 +37,7 @@ def data_uri(rel):
     mime = MIME[os.path.splitext(rel)[1].lower()]
     return f'data:{mime};base64,' + base64.b64encode(open(path, 'rb').read()).decode()
 
-html, css, js = read('index.html'), read('style.css'), read('deck.js')
+html, css, js = read(SRC), read('style.css'), read('deck.js')
 
 # 1) Font Google → @font-face nhúng sẵn (chỉ giữ bộ chữ latin, latin-ext, vietnamese)
 m = re.search(r'<link href="(https://fonts\.googleapis\.com/css2[^"]+)" rel="stylesheet">', html)

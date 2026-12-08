@@ -20,10 +20,27 @@ Dùng file `ban-offline/Slide-tham-luan-2026.html`: một file duy nhất đã c
 Chép file này vào USB hoặc máy chiếu rồi mở bằng Chrome hoặc Edge, không cần mạng.
 Sau khi sửa slide, tạo lại file này bằng lệnh `python3 xuat-file-offline.py` (lúc tạo cần có mạng để tải font).
 
+### Bản đầy đủ (18 slide)
+
+Bản chính hiện là bản 14 slide theo bài phát biểu. Bản 18 slide trước đó vẫn giữ:
+
+- Xem trực tuyến: thêm `ban-day-du.html` vào cuối link trình chiếu.
+- Bản offline: `ban-offline/Slide-tham-luan-2026-ban-day-du.html` (tạo bằng `python3 xuat-file-offline.py ban-day-du.html`).
+
+### Bản rút gọn (13 slide)
+
+Bản rút gọn bỏ 5 slide không khớp với bài phát biểu: Bố cục tham luận, Giải pháp 05 (vòng cải tiến), Giải pháp 07 (người chiến sĩ toàn diện), "Năm lấy" và Những hình ảnh diễn tập.
+Bản đầy đủ vẫn giữ nguyên.
+
+- Xem trực tuyến: thêm `rut-gon.html` vào cuối link trình chiếu.
+- Bản offline: `ban-offline/Slide-tham-luan-2026-rut-gon.html`.
+- Bản rút gọn sinh từ bản đầy đủ. Sau khi sửa `ban-day-du.html`, tạo lại bằng `python3 tao-ban-rut-gon.py` rồi `python3 xuat-file-offline.py rut-gon.html`.
+
 ## Các file
 
 ```
-index.html                 ← NỘI DUNG 19 slide (sửa chữ ở đây)
+index.html                 ← NỘI DUNG 14 slide, bản chính (sửa chữ ở đây)
+ban-day-du.html            ← bản đầy đủ 18 slide
 style.css                  ← màu, font, kiểu thẻ, kiểu hiệu ứng
 deck.js                    ← điều khiển + chữ chân trang, logo
 assets/                    ← ảnh xuất từ Figma
@@ -74,7 +91,7 @@ Mỗi phần tử có hiệu ứng mang thuộc tính `data-a="…"`:
 sips -s format avif -s formatOptions 60 anh-moi.jpg --out assets/nenA.avif
 ```
 
-**Ảnh chân dung slide 2:** thay file `assets/photo2.jpg` (ảnh dọc, tỉ lệ khoảng 432×572).
+**Ảnh chân dung slide 2:** thay file `assets/photo2-v5.jpg` (ảnh dọc, tỉ lệ khoảng 432×572).
 
 ## Thêm slide
 Chép nguyên một khối `<section class="slide" …> … </section>` có bố cục giống slide bạn cần, dán vào chỗ muốn chèn, rồi sửa chữ. Số trang và thanh tiến trình tự cập nhật. Thanh tiến trình đổi bằng `data-prog="I"` … `"V"`, hoặc `"mo-dau"` cho phần mở đầu.

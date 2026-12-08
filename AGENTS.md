@@ -6,15 +6,15 @@
 
 ## 1. Dự án là gì
 
-Bản trình chiếu HTML 19 slide có hiệu ứng, dựng lại từ thiết kế Figma, dùng cho tham luận
+Bản trình chiếu HTML 14 slide (bản v5, `index.html`) có hiệu ứng, dựng lại từ thiết kế Figma, dùng cho tham luận
 "Giải pháp nâng cao chất lượng huấn luyện, diễn tập sát thực tế tác chiến"
 (Đoàn Cảnh sát đặc nhiệm số 1, Hội nghị tổng kết công tác 2026).
 
 - **Link trình chiếu (GitHub Pages):** https://huymin220901.github.io/slide-tham-luan-2026/
 - **Repo:** https://github.com/huymin220901/slide-tham-luan-2026 (công khai, nhánh `main`; Pages build từ thư mục gốc `main`)
 - **Bản cũ trên claude.ai:** https://claude.ai/artifact/QMXAL9tR6aEB6eikmR6SoU. Bản này **không** tự đồng bộ với repo; nếu cần cập nhật thì phải đăng lại thủ công.
-- **Nguồn thiết kế:** Figma file key `19K1M6yfGbXw8zi2aVo7KR`, trang `Animation` (id `133:11905`), section **`451:11320` ("Ver 3")** từ v4. Section `363:2056` ("Ver 02") là nguồn của v3; section cũ `133:11906` ("Bản B · Nhiều hình ảnh") là nguồn của v1, v2.
-- **Phiên bản hiện tại:** **v4** (tag `v4` trên GitHub, 08/12/2026). Bản trước: tag `v3`. Lịch sử xem mục 10.
+- **Nguồn thiết kế:** Figma file key `19K1M6yfGbXw8zi2aVo7KR`, trang `Animation` (id `133:11905`). Bản chính (v5) theo section **`489:5356` ("Ver 4 · Rút gọn 13 slide (theo bài phát biểu)")**. Bản đầy đủ 18 slide (`ban-day-du.html`) theo section `451:11320` ("Ver 3"). Section `363:2056` ("Ver 02") là nguồn của v3; section cũ `133:11906` ("Bản B · Nhiều hình ảnh") là nguồn của v1, v2.
+- **Phiên bản hiện tại:** **v5** (08/12/2026): `index.html` 14 slide theo bài phát biểu, chưa gắn tag. Bản 18 slide cũ giữ ở `ban-day-du.html`; tag `v4` là bản 19 slide. Lịch sử xem mục 10.
 
 **Nguyên tắc đã thống nhất với người dùng ("kết hợp"):**
 - Toàn bộ **chữ là chữ thật trong HTML**, sửa trực tiếp trong `index.html`.
@@ -24,13 +24,15 @@ Bản trình chiếu HTML 19 slide có hiệu ứng, dựng lại từ thiết k
 ## 2. Cấu trúc file
 
 ```
-index.html                 Nội dung 18 slide (mỗi slide là 1 <section class="slide">), CSS riêng vài slide trong <style> đầu file
+index.html                 BẢN CHÍNH v5: 14 slide (mỗi slide là 1 <section class="slide">), CSS riêng vài slide trong <style> đầu file (khối "Riêng bản v5")
+ban-day-du.html            Bản đầy đủ 18 slide (bản trước v5), vẫn sửa tay được
 style.css                  Token màu, font, component (thẻ, băng vàng, ô lưới…), keyframes hiệu ứng, loader, thanh tiến trình
 deck.js                    Điều khiển: dựng logo/chân trang/thanh tiến trình, icon SVG, co giãn, chuyển slide, tải trước ảnh
 assets/                    Ảnh (AVIF cho nền/ảnh chìm/ảnh tách nền; JPG cho ảnh chụp; PNG cho huy hiệu, sao)
 figma-assets.json          Bảng ghép tên file ảnh ↔ node Figma (mode render|fill, format, scale)
 cap-nhat-anh-tu-figma.py   Tải lại ảnh từ Figma REST API (cần FIGMA_TOKEN), tự chuyển sang AVIF bằng `sips` (macOS)
-xuat-file-offline.py       Xuất 1 file HTML chạy không cần mạng (nhúng CSS, JS, ảnh, font) → ban-offline/ (bị .gitignore)
+xuat-file-offline.py       Xuất 1 file HTML chạy không cần mạng (nhúng CSS, JS, ảnh, font) → ban-offline/ (bị .gitignore); nhận tham số file nguồn
+tao-ban-rut-gon.py         Sinh rut-gon.html (13 slide) từ ban-day-du.html: bỏ slide 05 Mục lục, 11 Vòng cải tiến, 13 Giải pháp 07, 14 "Năm lấy", 17 Hình ảnh diễn tập
 thumbnail.jpg              Ảnh xem trước link (og:image), chụp slide 1, 1200×675
 README.md                  Hướng dẫn cho người dùng (tiếng Việt)
 work/                      Thư mục nháp cũ, bị .gitignore, không dùng
@@ -88,31 +90,55 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 - Gradient kim loại `--g1` (#fff3c4 → #f6d06a → #c99030 → #fbe6a2 → #b07a1e); gradient nhạt `--pale` (#fffbea → #f7dc93).
 - Chữ ánh kim: `.t-gold` / `.t-pale` (background-clip:text). **Bẫy đã gặp:** nền chỉ tô trong khung dòng chữ nên dấu chồng của chữ hoa tiếng Việt (Ố, Ắ, Ẳ, Ệ…) bị cắt mất. Đã sửa bằng `padding-block:.3em .12em` + `margin-block:-.3em -.12em` trên `.t-gold,.t-pale`. Phần tử nào đặt `margin-top` riêng phải trừ `.3em` (ví dụ `.ptitle .tt{margin-top:calc(12px - .3em)}`). Mọi chữ gradient tự viết thêm, như `.pill span`, cũng cần `padding-block` tương tự. Bóng chữ dùng `filter: drop-shadow` qua `.sh-lg` / `.sh-sm`, vì `text-shadow` không hợp với chữ gradient.
 - Component: `.ptitle` (tiêu đề trang), `.band` (băng vàng; `.band.mid` = căn giữa, dùng ở slide 6/8/9/10, slide 3 căn trái), `.cell` / `.cell.row` (ô lưới), `.card.cream` / `.card.glass` / `.card.dark` (thẻ), `.toc` (dòng mục lục), `.bul` (gạch đầu dòng sao), `.stars` (dải sao), `.node.gold` / `.node.dark` (nút sơ đồ tròn), `.pcard` (thẻ có ảnh trên đầu + huy hiệu số `.bd` + phần chữ `.pb`, dùng ở slide 6/10). Huy hiệu số của thẻ kem (`.card.cream .badge`) và thẻ ảnh (`.pcard .bd`) cùng kiểu: nền đỏ rượu, viền 3px ánh kim (`--g1h`, kỹ thuật padding-box/border-box), số ánh kim (`<span>` bên trong, background-clip:text), `.stars.sm` (dải sao nhỏ), `.halo`, `.dots`.
-- Component v4 (cuối `style.css`): `.ntag.neg/.pos` + `.nrow` + `.narrow` (slide 4), `.ph8` (khung ảnh slide 8, `--s` = điểm bắt đầu tối dần), `.tile` (ô ảnh slide 9), `.ph10` + `.tcard` (ảnh và thẻ chữ slide 10), `.cell.ci` + `.cimg` (ô có ảnh chìm slide 14; `.cimg.gray` = ảnh xám), `.vcard` (thẻ dọc nửa ảnh slide 16), `.wm` (số chìm lớn trong thẻ).
+- Component v4 (cuối `style.css`): `.ntag.neg/.pos` + `.nrow` + `.narrow` (slide 4), `.ph8` (khung ảnh slide 8, `--s` = điểm bắt đầu tối dần), `.tile` (ô ảnh slide 9), `.ph10` + `.tcard` (ảnh và thẻ chữ slide 10), `.qcard` + `.qnote` (5 thẻ ảnh so le và ghi chú nền vàng, slide 13 "Giải pháp 07"), `.vcard` (thẻ dọc nửa ảnh slide 16), `.wm` (số chìm lớn trong thẻ).
 
 ## 5. Bản đồ slide ↔ Figma
+
+### Bản chính `index.html` (v5, section `489:5356`)
+
+| # | Nội dung | Frame Figma |
+|---|---|---|
+| 01 | Bìa (tiêu đề "…diễn tập phương án tác chiến sát thực tế", huy hiệu `badge-cscd.png`) | 489:5357 |
+| 02 | Người trình bày (chủ đề đầy đủ 2 dòng, `.inforow.tall`) | 489:5387 |
+| 03 | Trích dẫn "Đối với người lính đặc nhiệm…" (`.qmark`, nền `nenB`) | 489:5426 |
+| 04 | Vấn đề cốt lõi: Không phải nhiều hơn – mà là đúng hơn (chia đôi màn, `.nx`/`.ny`) | 489:5436 |
+| 05 | Thước đo của diễn tập: Kiểm nghiệm bản lĩnh (cùng bố cục, cùng ảnh slide 04) | 489:5477 |
+| 06 | Ba điểm nghẽn (`.toc` + 3 khung ảnh `v5-6a–c.jpg`) | 489:5518 |
+| 07 | Bốn nhóm giải pháp đột phá (4 ô ảnh `.tile.tall`, `v5-7a–d.jpg`) | 489:5536 |
+| 08 | Giải pháp 01 & 02 (hàng so le `.ph10` + `.tcard`, `v5-8a–d.jpg`, băng vàng) | 489:5573 |
+| 09 | Giải pháp 03 & 04 (sơ đồ hiệp đồng, ảnh `photo11a–c.jpg`) | 489:5602 |
+| 10 | Giải pháp 04: thao trường, VR/AR (`.ph8.red` + `.card.glass`, `v5-10a/b.jpg`) | 489:5647 |
+| 11 | Kiến nghị (2 thẻ `.vcard.w`, `v5-11a/b.jpg`) | 489:5660 |
+| 12 | Quyết tâm thực hiện (ảnh xe `photo17.jpg` + `nen17.jpg`) | 489:5716 |
+| 13 | Những hình ảnh diễn tập (lưới 4×2 `photo18a–h-v4.jpg`) | 487:15551 |
+| 14 | Lời cảm ơn | 489:5735 |
+
+Ảnh nền mờ ("chìm") ở bản v5 dùng lại `chim_*.jpg` sẵn có cùng tỉ lệ, không tải riêng.
+
+### Bản đầy đủ `ban-day-du.html` (18 slide, section Ver 3)
 
 | # | Nội dung | Frame Figma (section Ver 3) |
 |---|---|---|
 | 01 | Bìa | 451:11785 |
-| 02 | Người trình bày (ảnh chân dung `photo2.jpg`) | 451:11749 |
-| 03 | Đặt vấn đề (ảnh khung viền vàng bên phải) | 451:11721 |
+| 02 | Người trình bày (ảnh chân dung `photo2-v5.jpg`, khung chữ nhật bo góc) | 451:11749 |
+| 03 | Đặt vấn đề (ảnh `photo3-v5.jpg` khung viền vàng bên phải) | 451:11721 |
 | 04 | Thông điệp cốt lõi (chia đôi màn: trái ảnh xám "Không phải", phải ảnh màu "Mà là") | 451:12935 |
 | 05 | Bố cục tham luận (mục lục I–V) | 451:11665 |
 | 06 | Ba yêu cầu mới (3 thẻ có ảnh trên đầu) | 451:11627 |
-| 07 | Câu nhấn (trích dẫn) | 451:11617 |
-| 08 | Năm hạn chế (+ 3 khung ảnh viền vàng) | 451:13677 |
-| 09 | Bảy nhóm giải pháp (7 ô ảnh, hiện lần lượt) | 451:13760 |
-| 10 | Giải pháp 01 & 02 (hàng so le: cặp ảnh + thẻ chữ) | 451:13189 |
-| 11 | Giải pháp 03 & 04 (3 nút ảnh tròn + tâm "Hiệp đồng") | 451:11510 |
-| 12 | Giải pháp 05 (vòng cải tiến, 4 nút ảnh tròn + ô tiêu chí) | 451:11462 |
-| 13 | Giải pháp 06 (3 khung ảnh) | 451:11449 |
-| 14 | Giải pháp 07 (ảnh 2 chiến sĩ, 5 ô phẩm chất có ảnh chìm) | 461:14417 |
-| 15 | Nguyên tắc "Năm lấy" (bậc thang 5 ảnh) | 451:11391 |
-| 16 | Kiến nghị, đề xuất (4 thẻ dọc nửa ảnh) | 461:14240 |
-| 17 | Quyết tâm thực hiện (ảnh xe + nền đỏ mờ dần) | 451:11321 |
-| 18 | Những hình ảnh diễn tập (lưới 4×2 ảnh + bảng tiêu đề) | 451:11829 |
-| 19 | Lời cảm ơn (căn giữa) | 451:11815 |
+| 07 | Năm hạn chế (+ 3 khung ảnh viền vàng) | 451:13677 |
+| 08 | Bảy nhóm giải pháp (7 ô ảnh, hiện lần lượt) | 451:13760 |
+| 09 | Giải pháp 01 & 02 (hàng so le: cặp ảnh + thẻ chữ) | 451:13189 |
+| 10 | Giải pháp 03 & 04 (3 nút ảnh tròn + tâm "Hiệp đồng") | 451:11510 |
+| 11 | Giải pháp 05 (vòng cải tiến, 4 nút ảnh tròn + ô tiêu chí) | 451:11462 |
+| 12 | Giải pháp 06 (3 khung ảnh) | 451:11449 |
+| 13 | Giải pháp 07 (5 thẻ ảnh so le `.qcard` + ghi chú nền vàng) | 478:14735 |
+| 14 | Nguyên tắc "Năm lấy" (bậc thang 5 ảnh) | 451:11391 |
+| 15 | Kiến nghị, đề xuất (4 thẻ dọc nửa ảnh) | 461:14240 |
+| 16 | Quyết tâm thực hiện (ảnh xe + nền đỏ mờ dần) | 451:11321 |
+| 17 | Những hình ảnh diễn tập (lưới 4×2 ảnh + bảng tiêu đề) | 451:11829 |
+| 18 | Lời cảm ơn (căn giữa, huy hiệu CSCĐ `badge-cscd.png`) | 451:11815 |
+
+Slide "07 · Câu nhấn" (Figma `451:11617`) đã bỏ khỏi HTML theo yêu cầu (08/12/2026), vẫn còn trong Figma. Số trang ở chân trang tự đánh nên các slide sau lùi 1 so với tên frame Figma.
 
 Ảnh ↔ node: xem `figma-assets.json`.
 - `mode:"render"` xuất nguyên lớp qua `/v1/images`.
@@ -135,10 +161,11 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 
 ## 7. Triển khai
 - Đẩy lên `main` thì GitHub Pages tự build sau khoảng 1–2 phút.
-- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=15, deck v=7) để trình duyệt không trộn bản cũ với bản mới.
+- **Cache:** Pages đặt `max-age=600`. Mỗi lần sửa `style.css` hoặc `deck.js`, **tăng số phiên bản** trong `index.html` (`style.css?v=N`, `deck.js?v=N`; hiện là style v=16, deck v=8) để trình duyệt không trộn bản cũ với bản mới.
 - Ảnh xem trước link: thẻ `og:*` / `twitter:*` trong `<head>` trỏ tới `thumbnail.jpg` bằng URL tuyệt đối của Pages. Đổi tên miền thì sửa các thẻ này.
 - Commit message tiếng Việt, mô tả ngắn thay đổi.
-- **Bản offline:** sau mỗi lần sửa, chạy `python3 xuat-file-offline.py` (cần mạng để tải font) để tạo lại `ban-offline/Slide-tham-luan-2026.html` (~12 MB). Ảnh nền `url(...)` được gom thành biến CSS `--aN` để mỗi ảnh chỉ nhúng một lần.
+- **Bản offline:** sau mỗi lần sửa, chạy `python3 xuat-file-offline.py` (cần mạng để tải font) để tạo lại `ban-offline/Slide-tham-luan-2026.html` (~10 MB, bản chính). Bản đầy đủ: `python3 xuat-file-offline.py ban-day-du.html`. Ảnh nền `url(...)` được gom thành biến CSS `--aN` để mỗi ảnh chỉ nhúng một lần.
+- **Bản rút gọn** (từ bản đầy đủ): sau mỗi lần sửa `ban-day-du.html`, chạy `python3 tao-ban-rut-gon.py` rồi `python3 xuat-file-offline.py rut-gon.html` (→ `ban-offline/Slide-tham-luan-2026-rut-gon.html`). Script bỏ slide theo comment đánh dấu (`<!-- 05 · …`, `12`, `14`, `15`, `18`: số frame Figma cũ), nên giữ nguyên các comment này. Bản rút gọn khớp với bài phát biểu (các đoạn không có trong bài đã bỏ). Trên Pages: `…/rut-gon.html`.
 
 ## 8. Cách kiểm tra sau khi sửa
 1. Chạy server tĩnh: `python3 -m http.server 8766`, mở `http://127.0.0.1:8766/`.
@@ -156,6 +183,21 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 ## 10. Lịch sử phiên bản
 
 Mỗi phiên bản lớn được gắn tag git. Muốn xem hoặc khôi phục bản cũ: `git checkout v1` (xem), `git checkout main` (quay lại).
+
+### v5 (08/12/2026, chưa gắn tag)
+- `index.html` thành bản 14 slide theo Figma section `489:5356` (khớp bài phát biểu). Bản 18 slide trước đó chuyển sang `ban-day-du.html`; bản rút gọn 13 slide (`rut-gon.html`) nay sinh từ `ban-day-du.html`.
+- Ảnh mới `assets/v5-*.jpg`; CSS riêng trong `<style>` đầu `index.html`.
+
+### Cập nhật 08/12/2026 sau v4
+Theo comment "Update" trong Figma section Ver 3:
+- **Bỏ slide 07** "Câu nhấn": còn 18 slide.
+- **Slide 2:** khung chân dung chữ nhật bo góc 24px, viền `#fbe39a`; ảnh `photo2-v5.jpg` cắt lại theo Figma. Lớp chữ "ẢNH CHÂN DUNG" trong Figma là ghi chú giữ chỗ, không dựng.
+- **Slide 3:** ảnh mới `photo3-v5.jpg` (diễn tập tại ga tàu điện), cắt sẵn đúng khung, viền vàng 3px.
+- **Slide 14 → 13 "Giải pháp 07":** thiết kế mới `478:14735`: 5 thẻ ảnh dọc so le (`photo14a–e-v5.jpg`), số ánh kim lớn + chữ ở đáy, ghi chú nền vàng có sao đỏ. Bỏ ảnh chiến sĩ tách nền `soldier14.avif` và các ô cũ.
+- **Slide 19 → 18:** huy hiệu CSCĐ mới (`badge-cscd.png`), bỏ dòng "Chúc hội nghị thành công tốt đẹp!", khối chữ dời xuống 24px.
+- Slide 15 "Năm lấy": đã so chồng với Figma, không có khác biệt.
+- Thêm nút toàn màn hình tự ẩn và script `xuat-file-offline.py` (cùng ngày).
+- Thêm bản rút gọn 13 slide `rut-gon.html` (script `tao-ban-rut-gon.py`) khớp bài phát biểu.
 
 ### v4 (08/12/2026, tag `v4`)
 Dựng lại theo section Figma "Ver 3" (`451:11320`), vẫn 19 slide, giữ hiệu ứng thẻ:

@@ -43,7 +43,7 @@ let cur = 0;
 document.querySelectorAll('[data-icon]').forEach(el => { el.insertAdjacentHTML('afterbegin', ICONS[el.dataset.icon] || ''); });
 /* --- Hiệu ứng riêng cho thẻ (card): thẻ nổi lên 3D, nội dung bên trong hiện lần lượt, vệt sáng quét qua ---
    Áp dụng tự động cho các phần tử dưới đây nếu có data-a. Muốn bỏ cho một thẻ: thêm class "no-fx". */
-const CARD_SEL = '.pcard,.card,.cell,.step,.crit,.tile,.tcard,.vcard';
+const CARD_SEL = '.pcard,.card,.cell,.step,.crit,.tile,.tcard,.vcard,.qcard';
 const CARD_ANIM = { up: 'card', zoom: 'card', pop: 'card', fade: 'card', left: 'cardL', right: 'cardR' };
 document.querySelectorAll(CARD_SEL).forEach(el => {
   if (!el.dataset.a || el.classList.contains('no-fx')) return;

@@ -320,13 +320,6 @@ body.static .fx-card *,body.static .fx-card>.sheen::before{animation:none!import
 .tcard .h{position:absolute;left:132px;top:49px;width:886px;font:700 32px/1.25 "Be Vietnam Pro";color:#a40505;white-space:nowrap}
 .tcard .p{position:absolute;left:38px;top:126px;width:976px;font:400 23px/1.45 "Be Vietnam Pro";color:#292626}
 
-/* ---------- Slide 14: ô phẩm chất có ảnh chìm ---------- */
-.cell.ci::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(61,3,5,.85),rgba(61,3,5,.5) 60%,rgba(61,3,5,.2))}
-.cell.ci>.cimg{position:absolute;inset:0;z-index:0;overflow:hidden}
-.cell.ci>.cimg.gray{filter:grayscale(1)}
-.cell.ci>.cimg img{display:block;width:100%;height:100%;object-fit:cover;opacity:.38}
-.cell.ci>:not(.cimg):not(.sheen){position:relative;z-index:2}
-
 /* ---------- Slide 16: thẻ dọc nửa ảnh ---------- */
 .vcard{width:413px;height:730px;border-radius:16px;border:2.5px solid transparent;
   background:linear-gradient(var(--cream),var(--cream)) padding-box,linear-gradient(180deg,#fbe39a,#f3c653) border-box;box-shadow:0 14px 28px rgba(31,0,0,.5)}
@@ -341,3 +334,12 @@ body.static .fx-card *,body.static .fx-card>.sheen::before{animation:none!import
 .vcard .nb span{font:700 15px/1.2 Montserrat;letter-spacing:.16em;color:var(--wine)}
 .vcard .h{margin-top:12px;font:700 26px/1.22 "Be Vietnam Pro";color:#a40505}
 .vcard .p{margin-top:12px;font:400 19px/1.45 "Be Vietnam Pro";color:#292626}
+
+/* ---------- Slide 14 (v5): năm thẻ ảnh so le + ghi chú nền vàng ---------- */
+.qcard{width:324px;height:560px;border-radius:14px;border:3px solid #fbe39a;background:#3d0305;box-shadow:0 14px 28px rgba(31,0,0,.5)}
+.qcard>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.qcard::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(61,3,5,.05),rgba(61,3,5,.15) 45%,rgba(61,3,5,.95))}
+.qcard .n{position:absolute;left:21px;z-index:2;font:800 64px/1.22 Montserrat}
+.qcard .t{position:absolute;left:21px;width:276px;z-index:2;font:600 28px/1.25 "Be Vietnam Pro";color:var(--cream)}
+.qnote{left:228.5px;top:880px;display:flex;align-items:center;gap:18px;padding:18px 40px;border-radius:12px;background:linear-gradient(180deg,#fbe39a,#f3c653);color:var(--wine);font:600 24px/1.25 "Be Vietnam Pro";white-space:nowrap}
+.qnote svg{flex:none;width:30px;height:30px;fill:var(--red)}
