@@ -20,6 +20,13 @@ Dùng file `ban-offline/Slide-tham-luan-2026.html`: một file duy nhất đã c
 Chép file này vào USB hoặc máy chiếu rồi mở bằng Chrome hoặc Edge, không cần mạng.
 Sau khi sửa slide, tạo lại file này bằng lệnh `python3 xuat-file-offline.py` (lúc tạo cần có mạng để tải font).
 
+### Bản v6 (19 slide, theo storyboard)
+
+Bản mới dựng theo thiết kế Figma "Ver 5 · Theo storyboard L2 (Final)". Bản chính chưa đổi.
+
+- Xem trực tuyến: thêm `v6.html` vào cuối link trình chiếu.
+- Bản offline: `ban-offline/Slide-tham-luan-2026-v6.html` (tạo bằng `python3 xuat-file-offline.py v6.html`).
+
 ### Bản đầy đủ (18 slide)
 
 Bản chính hiện là bản 14 slide theo bài phát biểu. Bản 18 slide trước đó vẫn giữ:
@@ -40,6 +47,7 @@ Bản đầy đủ vẫn giữ nguyên.
 
 ```
 index.html                 ← NỘI DUNG 14 slide, bản chính (sửa chữ ở đây)
+v6.html                    ← bản v6, 19 slide theo storyboard
 ban-day-du.html            ← bản đầy đủ 18 slide
 style.css                  ← màu, font, kiểu thẻ, kiểu hiệu ứng
 deck.js                    ← điều khiển + chữ chân trang, logo

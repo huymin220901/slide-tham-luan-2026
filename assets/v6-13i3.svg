@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon &#194;&#183; dem">
+<circle id="N&#225;&#187;&#129;n icon" cx="32" cy="32" r="31" fill="#F3C653" fill-opacity="0.14" stroke-width="2" stroke="url(#paint0_linear_0_15)"/>
+<g id="Glyph">
+<path id="Vector" d="M42.5 35.375C42.1242 37.5407 41.1608 39.5615 39.7149 41.2171C38.269 42.8726 36.3961 44.0992 34.3007 44.763C32.2053 45.4268 29.9678 45.5023 27.8324 44.9813C25.697 44.4603 23.7457 43.3628 22.1914 41.8086C20.6372 40.2543 19.5397 38.303 19.0187 36.1676C18.4977 34.0322 18.5732 31.7947 19.237 29.6993C19.9008 27.6039 21.1274 25.731 22.7829 24.2851C24.4385 22.8392 26.4593 21.8758 28.625 21.5C26.7851 23.3399 25.7514 25.8354 25.7514 28.4375C25.7514 31.0396 26.7851 33.5351 28.625 35.375C30.4649 37.2149 32.9604 38.2486 35.5625 38.2486C38.1646 38.2486 40.6601 37.2149 42.5 35.375Z" stroke-width="3" stroke-linejoin="round" stroke="url(#paint1_linear_0_15)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_15" x1="32" y1="0" x2="32" y2="64" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF3C4"/>
+<stop offset="0.28" stop-color="#F6D06A"/>
+<stop offset="0.5" stop-color="#C99030"/>
+<stop offset="0.7" stop-color="#FBE6A2"/>
+<stop offset="1" stop-color="#B07A1E"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_15" x1="30.5883" y1="21.5" x2="30.5883" y2="45.3233" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF3C4"/>
+<stop offset="0.28" stop-color="#F6D06A"/>
+<stop offset="0.5" stop-color="#C99030"/>
+<stop offset="0.7" stop-color="#FBE6A2"/>
+<stop offset="1" stop-color="#B07A1E"/>
+</linearGradient>
+</defs>
+</svg>

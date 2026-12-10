@@ -14,7 +14,7 @@ Bản trình chiếu HTML 14 slide (bản v5, `index.html`) có hiệu ứng, d�
 - **Repo:** https://github.com/huymin220901/slide-tham-luan-2026 (công khai, nhánh `main`; Pages build từ thư mục gốc `main`)
 - **Bản cũ trên claude.ai:** https://claude.ai/artifact/QMXAL9tR6aEB6eikmR6SoU. Bản này **không** tự đồng bộ với repo; nếu cần cập nhật thì phải đăng lại thủ công.
 - **Nguồn thiết kế:** Figma file key `19K1M6yfGbXw8zi2aVo7KR`, trang `Animation` (id `133:11905`). Bản chính (v5) theo section **`489:5356` ("Ver 4 · Rút gọn 13 slide (theo bài phát biểu)")**. Bản đầy đủ 18 slide (`ban-day-du.html`) theo section `451:11320` ("Ver 3"). Section `363:2056` ("Ver 02") là nguồn của v3; section cũ `133:11906` ("Bản B · Nhiều hình ảnh") là nguồn của v1, v2.
-- **Phiên bản hiện tại:** **v5** (08/12/2026): `index.html` 14 slide theo bài phát biểu, chưa gắn tag. Bản 18 slide cũ giữ ở `ban-day-du.html`; tag `v4` là bản 19 slide. Lịch sử xem mục 10.
+- **Phiên bản hiện tại:** **v5** (08/12/2026): `index.html` 14 slide theo bài phát biểu, chưa gắn tag. **Bản v6** (11/12/2026, 19 slide, Figma section `514:8299` "Ver 5 · Theo storyboard L2 (Final)") nằm riêng ở `v6.html`, chưa thay bản chính. Bản 18 slide cũ giữ ở `ban-day-du.html`; tag `v4` là bản 19 slide. Lịch sử xem mục 10.
 
 **Nguyên tắc đã thống nhất với người dùng ("kết hợp"):**
 - Toàn bộ **chữ là chữ thật trong HTML**, sửa trực tiếp trong `index.html`.
@@ -25,6 +25,7 @@ Bản trình chiếu HTML 14 slide (bản v5, `index.html`) có hiệu ứng, d�
 
 ```
 index.html                 BẢN CHÍNH v5: 14 slide (mỗi slide là 1 <section class="slide">), CSS riêng vài slide trong <style> đầu file (khối "Riêng bản v5")
+v6.html                    Bản v6: 19 slide theo storyboard L2 (Figma 514:8299); CSS riêng ở khối "Riêng bản v6" cuối <style> đầu file. Ảnh `assets/v6-*`
 ban-day-du.html            Bản đầy đủ 18 slide (bản trước v5), vẫn sửa tay được
 style.css                  Token màu, font, component (thẻ, băng vàng, ô lưới…), keyframes hiệu ứng, loader, thanh tiến trình
 deck.js                    Điều khiển: dựng logo/chân trang/thanh tiến trình, icon SVG, co giãn, chuyển slide, tải trước ảnh
@@ -115,6 +116,32 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 
 Ảnh nền mờ ("chìm") ở bản v5 dùng lại `chim_*.jpg` sẵn có cùng tỉ lệ, không tải riêng.
 
+### Bản v6 `v6.html` (19 slide, section `514:8299`)
+
+| # | Nội dung | Frame Figma |
+|---|---|---|
+| 01 | Bìa (ngày 12/12/2026) | 514:8300 |
+| 02 | Người trình bày (giống v5) | 514:8330 |
+| 03 | "Cảnh sát đặc nhiệm – Mũi nhọn thép" | 514:8369 |
+| 04 | Thách thức phi truyền thống (3 thẻ `.pcard`, `v6-4a–c.jpg`) | 514:8382 |
+| 05 | Vấn đề cốt lõi (chia đôi màn, `v6-5a/b.jpg`) | 514:8416 |
+| 06 | Chương "03 Điểm nghẽn" (`.chap` + `.toc6`) | 514:8457 |
+| 07 | Điểm nghẽn 01 (4 ô + ảnh `v6-7.jpg` + băng vàng) | 514:8472 |
+| 08 | Điểm nghẽn 02 (chia đôi màn, dùng lại `v5-5a/b.jpg`) | 514:8500 |
+| 09 | Điểm nghẽn 03 (sơ đồ 4 nút ảnh `v6-9a–d.png` + ô yêu cầu) | 514:8531 |
+| 10 | Chương "04 Nhóm giải pháp đột phá" | 514:8573 |
+| 11 | Giải pháp 01 (hàng so le `.ph10` + `.tcard`, `v6-11a–d.jpg`) | 514:8589 |
+| 12 | Giải pháp 02 (chia đôi màn, `v6-12a/b.jpg`) | 514:8618 |
+| 13 | Giải pháp 03 (tình huống → mục tiêu → kết quả, icon `v6-13*.svg`) | 514:8651 |
+| 14 | Giải pháp 04 · cán bộ huấn luyện (ảnh tròn `v6-14a.png`, 4 ô tiêu chí) | 514:8721 |
+| 15 | Giải pháp 04 · cơ sở vật chất (4 thẻ `.qcard.w4`, `v6-15a–d.jpg`) | 514:8781 |
+| 16 | Chúng tôi nhận thức sâu sắc (cụm ảnh `v6-16a–c.jpg` + 3 hàng) | 514:9308 |
+| 17 | Quyết tâm của đơn vị (3 ảnh nghiêng `v6-17a–c.jpg`) | 514:9419 |
+| 18 | Những hình ảnh diễn tập (lưới 4×2 `v6-18a–h.jpg`) | 514:8869 |
+| 19 | Lời cảm ơn (huy hiệu `v6-badge.png`) | 514:8902 |
+
+Ảnh v6 lấy từ ảnh gốc của fill (qua Figma MCP `get_design_context`), vùng cắt dựng lại bằng CSS (`left/top/width/height` theo % như Figma). `v6.html` sửa tay trực tiếp; thư mục `work/v6/` (bị .gitignore) chỉ là nháp lúc dựng.
+
 ### Bản đầy đủ `ban-day-du.html` (18 slide, section Ver 3)
 
 | # | Nội dung | Frame Figma (section Ver 3) |
@@ -183,6 +210,10 @@ Slide "07 · Câu nhấn" (Figma `451:11617`) đã bỏ khỏi HTML theo yêu c�
 ## 10. Lịch sử phiên bản
 
 Mỗi phiên bản lớn được gắn tag git. Muốn xem hoặc khôi phục bản cũ: `git checkout v1` (xem), `git checkout main` (quay lại).
+
+### v6 (11/12/2026, chưa gắn tag)
+- Thêm `v6.html`: 19 slide theo Figma section `514:8299` (storyboard L2). Bản chính `index.html` (v5) giữ nguyên.
+- Ảnh mới `assets/v6-*`; component mới `.chap`, `.toc6`, `.req`, `.cbox`, `.gbox`, `.ph16`, `.tilt`, `.g18` (khối "Riêng bản v6").
 
 ### v5 (08/12/2026, chưa gắn tag)
 - `index.html` thành bản 14 slide theo Figma section `489:5356` (khớp bài phát biểu). Bản 18 slide trước đó chuyển sang `ban-day-du.html`; bản rút gọn 13 slide (`rut-gon.html`) nay sinh từ `ban-day-du.html`.
