@@ -102,7 +102,7 @@ Thêm `?tinh` vào URL (ví dụ `index.html?tinh=1`): tắt mọi hiệu ứng,
 | 02 | Người trình bày (chủ đề đầy đủ 2 dòng, `.inforow.tall`) | 489:5387 |
 | 03 | Trích dẫn "Đối với người lính đặc nhiệm…" (`.qmark`, nền `nenB`) | 489:5426 |
 | 04 | Vấn đề cốt lõi: Không phải nhiều hơn – mà là đúng hơn (chia đôi màn, `.nx`/`.ny`) | 489:5436 |
-| 05 | Thước đo của diễn tập: Kiểm nghiệm bản lĩnh (cùng bố cục, cùng ảnh slide 04) | 489:5477 |
+| 05 | Thước đo của diễn tập: Kiểm nghiệm bản lĩnh (cùng bố cục slide 04, ảnh riêng `v5-5a/b.jpg`, ảnh trái giữ màu) | 489:5477 |
 | 06 | Ba điểm nghẽn (`.toc` + 3 khung ảnh `v5-6a–c.jpg`) | 489:5518 |
 | 07 | Bốn nhóm giải pháp đột phá (4 ô ảnh `.tile.tall`, `v5-7a–d.jpg`) | 489:5536 |
 | 08 | Giải pháp 01 & 02 (hàng so le `.ph10` + `.tcard`, `v5-8a–d.jpg`, băng vàng) | 489:5573 |

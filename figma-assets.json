@@ -419,6 +419,18 @@
       "format": "png",
       "scale": 1
     },
+    "v5-5a.jpg": {
+      "mode": "fill",
+      "node": "489:5481",
+      "format": "jpg",
+      "scale": 1
+    },
+    "v5-5b.jpg": {
+      "mode": "fill",
+      "node": "489:5483",
+      "format": "jpg",
+      "scale": 1
+    },
     "v5-6a.jpg": {
       "mode": "fill",
       "node": "489:5530",
